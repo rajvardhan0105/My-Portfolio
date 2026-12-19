@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -8,7 +8,7 @@
   <meta name="author" content="Rajvardhan Singh" />
   <meta name="keywords" content="Rajvardhan Singh, B.Tech CSE, IKGPTU, NIELIT Ropar, VisionAI, AgriInsight Analytics, CityCare, Full Stack Developer, Python, React, AI ML, Portfolio" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#F6F4EF" />
+  <meta name="theme-color" content="#060812" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -26,86 +26,94 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
 
-  <!-- Prevent theme flash on load (Editorial light-first default) -->
+  <!-- Prevent theme flash -->
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('rs-editorial-theme');
-        var theme = saved || 'light';
+        var saved = localStorage.getItem('rs-glass-theme');
+        var theme = saved || 'dark';
         document.documentElement.setAttribute('data-theme', theme);
         var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute('content', theme === 'dark' ? '#131210' : '#F6F4EF');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F7FC' : '#060812');
       } catch (e) {}
     })();
   </script>
 
-  <!-- Self-hosted Fonts -->
+  <!-- Self-hosted fonts & icons -->
   <link rel="stylesheet" href="assets/vendor/fonts/fonts.css" />
   <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <a href="#main" class="skip-link">Skip to main content</a>
-
-  <!-- Reading progress hairline -->
-  <div class="progress-rail" aria-hidden="true">
-    <div class="progress-fill" id="progress-fill"></div>
+  <!-- Atmospheric Aurora Background -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb aurora-orb--1"></div>
+    <div class="aurora-orb aurora-orb--2"></div>
+    <div class="aurora-orb aurora-orb--3"></div>
+    <div class="dot-grid"></div>
   </div>
 
-  <!-- ============ MASTHEAD HEADER ============ -->
-  <header class="masthead" id="masthead">
-    <div class="container masthead-inner">
-      <a href="#top" class="wordmark" aria-label="Rajvardhan Singh — Top">
-        <span class="wordmark-dot" aria-hidden="true"></span>
-        <span>RAJVARDHAN SINGH</span>
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+  </div>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ============ FLOATING GLASS NAVBAR ============ -->
+  <header class="header-wrap" id="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Rajvardhan Singh — Home">
+        <span class="brand-badge">RS</span>
+        <span class="brand-text">Rajvardhan</span>
       </a>
 
-      <nav class="nav-strip" aria-label="Primary">
-        <a href="#works" data-nav>Index</a>
-        <a href="#experience" data-nav>Experience</a>
+      <div class="nav-links">
+        <a href="#projects" data-nav>Projects</a>
         <a href="#about" data-nav>About</a>
-        <a href="#stack" data-nav>Stack</a>
-        <a href="#resume" data-nav>CV</a>
+        <a href="#skills" data-nav>Skills</a>
+        <a href="#resume" data-nav>Resume</a>
         <a href="#contact" data-nav>Contact</a>
-      </nav>
+      </div>
 
-      <div class="masthead-actions">
-        <button type="button" class="mode-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme (T)">
-          <span class="mode-indicator" aria-hidden="true"></span>
-          <span id="theme-label">Dark</span>
+      <div class="nav-right">
+        <button type="button" class="icon-pill theme-toggle" id="theme-toggle" aria-label="Toggle dark and light theme" aria-pressed="false">
+          <i class="fa-solid fa-moon theme-icon--moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun theme-icon--sun" aria-hidden="true"></i>
         </button>
 
-        <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="cv-btn">
-          <span>CV</span>
-          <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+        <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="btn btn-glow btn-xs nav-cv">
+          <i class="fa-solid fa-download" aria-hidden="true"></i>
+          <span>Resume</span>
         </a>
 
-        <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <button type="button" class="icon-pill menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
           <span></span><span></span>
         </button>
       </div>
-    </div>
+    </nav>
 
-    <!-- Mobile drawer -->
-    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
-      <nav class="drawer-nav" aria-label="Mobile navigation">
-        <a href="#works" data-drawer-link><span>01</span>Selected Index</a>
-        <a href="#experience" data-drawer-link><span>02</span>Experience &amp; Education</a>
-        <a href="#about" data-drawer-link><span>03</span>About</a>
-        <a href="#stack" data-drawer-link><span>04</span>Technical Stack</a>
-        <a href="#resume" data-drawer-link><span>05</span>Curriculum Vitae</a>
-        <a href="#contact" data-drawer-link><span>06</span>Contact</a>
-      </nav>
-      <div class="drawer-foot">
-        <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="action-solid">
-          <span>Download Resume (PDF)</span>
-          <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
-        </a>
-        <div class="drawer-links">
-          <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="mailto:rajvardhanrajput965@gmail.com">Email ↗</a>
+    <!-- Mobile glass drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-inner glass-card">
+        <nav class="mobile-links" aria-label="Mobile navigation">
+          <a href="#projects" data-mobile-link>Projects</a>
+          <a href="#about" data-mobile-link>About</a>
+          <a href="#skills" data-mobile-link>Skills</a>
+          <a href="#resume" data-mobile-link>Resume</a>
+          <a href="#contact" data-mobile-link>Contact</a>
+        </nav>
+        <div class="mobile-bottom">
+          <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="btn btn-glow btn-block">
+            <i class="fa-solid fa-download" aria-hidden="true"></i>
+            <span>Download Resume</span>
+          </a>
+          <div class="mobile-socials">
+            <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:rajvardhanrajput965@gmail.com" class="icon-pill" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+          </div>
         </div>
       </div>
     </div>
@@ -113,418 +121,510 @@
 
   <main id="main">
 
-    <!-- ============ HERO MASTHEAD ============ -->
-    <section class="hero" id="top">
+    <!-- ============ HERO + BENTO SPOTLIGHT ============ -->
+    <section class="hero" id="home">
       <div class="container">
-        <div class="hero-meta-bar">
-          <span><span class="meta-k">EDITION</span> 2026</span>
-          <span><span class="meta-k">DEGREE</span> B.TECH CSE · IKGPTU (2024–2028)</span>
-          <span class="hero-avail">
-            <span class="avail-dot" aria-hidden="true"></span>
-            OPEN TO INTERNSHIPS &amp; ROLES
-          </span>
-        </div>
-
-        <h1 class="display-title">
-          <span class="title-line">RAJVARDHAN</span>
-          <span class="title-line title-line--offset">
-            SINGH<span class="title-period" aria-hidden="true">.</span>
-          </span>
-        </h1>
-
-        <div class="hero-lead-grid">
-          <div class="hero-intro">
-            <p class="hero-role">Python, Full Stack &amp; Applied AI/ML Engineer</p>
-            <p class="hero-copy">
-              B.Tech Computer Science student and former <strong>AI &amp; ML Python Intern at NIELIT Ropar</strong>.
-              I build assistive computer vision systems, SQL-backed analytics dashboards, and
-              role-based React/Firebase web platforms — tested with pytest and Vitest.
-            </p>
-            <div class="hero-cta-row">
-              <a href="#works" class="action-solid">
-                <span>Selected Works</span>
-                <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
-              </a>
-              <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="action-outline">
-                <span>Download CV</span>
-                <i class="fa-solid fa-download" aria-hidden="true"></i>
-              </a>
-              <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="text-link">
-                GitHub <span aria-hidden="true">↗</span>
-              </a>
-              <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer" class="text-link">
-                LinkedIn <span aria-hidden="true">↗</span>
-              </a>
-            </div>
+        <div class="hero-center">
+          <div class="status-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE · IKGPTU (2024–2028) · Open to Internships &amp; Roles</span>
           </div>
 
-          <dl class="fact-sheet" aria-label="Profile quick facts">
-            <div>
-              <dt>01 / Education</dt>
-              <dd>B.Tech CSE — IKGPTU, Punjab (2024–2028)</dd>
-            </div>
-            <div>
-              <dt>02 / Experience</dt>
-              <dd>AI &amp; ML Python Intern — NIELIT Ropar (June 2026)</dd>
-            </div>
-            <div>
-              <dt>03 / Flagship Work</dt>
-              <dd>VisionAI · AgriInsight Analytics · CityCare</dd>
-            </div>
-            <div>
-              <dt>04 / Location</dt>
-              <dd>Jalandhar, Punjab, India · IST (UTC+5:30)</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
+          <h1 class="hero-title">
+            <span class="title-name">Rajvardhan Singh</span>
+            <span class="title-sub gradient-text">Python, Full Stack &amp; Applied AI/ML.</span>
+          </h1>
 
-      <!-- Subtle marquee strip bounded by hairlines -->
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span>VISIONAI</span><em>/</em>
-          <span>FLORENCE-2</span><em>/</em>
-          <span>RAPIDOCR ONNX</span><em>/</em>
-          <span>OPENCV</span><em>/</em>
-          <span>AGRIINSIGHT ANALYTICS</span><em>/</em>
-          <span>STREAMLIT</span><em>/</em>
-          <span>MYSQL &amp; SQLITE</span><em>/</em>
-          <span>CITYCARE</span><em>/</em>
-          <span>REACT 18 &amp; TYPESCRIPT</span><em>/</em>
-          <span>FIREBASE</span><em>/</em>
-          <span>PYTEST &amp; VITEST</span><em>/</em>
-          <span>VISIONAI</span><em>/</em>
-          <span>FLORENCE-2</span><em>/</em>
-          <span>RAPIDOCR ONNX</span><em>/</em>
-          <span>OPENCV</span><em>/</em>
-          <span>AGRIINSIGHT ANALYTICS</span><em>/</em>
-          <span>STREAMLIT</span><em>/</em>
-          <span>MYSQL &amp; SQLITE</span><em>/</em>
-          <span>CITYCARE</span><em>/</em>
-          <span>REACT 18 &amp; TYPESCRIPT</span><em>/</em>
-          <span>FIREBASE</span><em>/</em>
-          <span>PYTEST &amp; VITEST</span><em>/</em>
+          <p class="hero-desc">
+            Former AI &amp; ML Python Intern at <strong>NIELIT Ropar</strong> building assistive computer vision
+            systems, normalized SQL analytics platforms, and full-stack React &amp; Firebase web apps — backed by
+            automated pytest and Vitest suites.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-glow">
+              <span>Explore Projects</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="btn btn-glass">
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+            <div class="hero-social-row">
+              <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="mailto:rajvardhanrajput965@gmail.com" class="icon-pill" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Bento Deck -->
+        <div class="hero-bento">
+          <article class="glass-card bento-tile bento-intern spotlight-card">
+            <div class="tile-top">
+              <span class="tile-icon tile-icon--indigo"><i class="fa-solid fa-eye" aria-hidden="true"></i></span>
+              <span class="chip-pill chip-pill--live">June 2026</span>
+            </div>
+            <h3>AI &amp; ML Python Intern</h3>
+            <p class="tile-sub">NIELIT Ropar · Summer Training</p>
+            <p class="tile-text">
+              Built <strong>VisionAI</strong> with Florence-2, RapidOCR (PP-OCRv4 ONNX), OpenCV enhancement,
+              Edge-TTS/SAPI5 voice synthesis, HUD corridors &amp; pytest.
+            </p>
+            <a href="https://github.com/rajvardhan0105/VisionAI" target="_blank" rel="noopener noreferrer" class="tile-link">
+              <span>View VisionAI</span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </article>
+
+          <article class="glass-card bento-tile bento-code spotlight-card">
+            <div class="code-head">
+              <div class="code-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="code-tabs" role="tablist" aria-label="Code preview">
+                <button type="button" class="code-tab active" role="tab" aria-selected="true" data-code-tab="profile">profile.py</button>
+                <button type="button" class="code-tab" role="tab" aria-selected="false" data-code-tab="stack">stack.json</button>
+              </div>
+            </div>
+            <div class="code-body">
+              <pre data-code-panel="profile"><code><span class="kw">class</span> <span class="cls">Engineer</span>:
+    name     = <span class="str">"Rajvardhan Singh"</span>
+    degree   = <span class="str">"B.Tech CSE · IKGPTU"</span>
+    location = <span class="str">"Jalandhar, Punjab (IST)"</span>
+    builds   = [<span class="str">"VisionAI"</span>, <span class="str">"AgriInsight"</span>, <span class="str">"CityCare"</span>]
+    testing  = [<span class="str">"pytest"</span>, <span class="str">"vitest"</span>]</code></pre>
+              <pre data-code-panel="stack" hidden><code>{
+  <span class="key">"langs"</span>:   [<span class="str">"Python"</span>, <span class="str">"TypeScript"</span>, <span class="str">"SQL"</span>],
+  <span class="key">"web"</span>:     [<span class="str">"React"</span>, <span class="str">"Flask"</span>, <span class="str">"Streamlit"</span>],
+  <span class="key">"ai_cv"</span>:   [<span class="str">"Florence-2"</span>, <span class="str">"RapidOCR"</span>, <span class="str">"OpenCV"</span>],
+  <span class="key">"cloud"</span>:   [<span class="str">"MySQL"</span>, <span class="str">"SQLite"</span>, <span class="str">"Firebase"</span>],
+  <span class="key">"deploy"</span>:  [<span class="str">"Render"</span>, <span class="str">"Vercel"</span>, <span class="str">"GH Pages"</span>]
+}</code></pre>
+            </div>
+          </article>
+
+          <article class="glass-card bento-tile bento-edu spotlight-card">
+            <div class="tile-top">
+              <span class="tile-icon tile-icon--teal"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+              <span class="chip-pill">2024–2028</span>
+            </div>
+            <h3>B.Tech CSE</h3>
+            <p class="tile-sub">IKGPTU, Punjab</p>
+            <p class="tile-text">DSA · DBMS · Software Engineering · AI &amp; Machine Learning</p>
+          </article>
+
+          <article class="glass-card bento-tile bento-lead spotlight-card">
+            <div class="tile-top">
+              <span class="tile-icon tile-icon--violet"><i class="fa-solid fa-users" aria-hidden="true"></i></span>
+              <span class="chip-pill">Leadership</span>
+            </div>
+            <h3>Head Event Coordinator</h3>
+            <p class="tile-sub">IKGPTU Tech &amp; Cultural Fests</p>
+            <p class="tile-text">Directed stage/AV cues and led 15–20 volunteers with run-of-show checklists.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ 01 / SELECTED WORKS (INTERACTIVE INDEX) ============ -->
-    <section class="section" id="works">
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow"><span class="idx">01</span> Selected Works</p>
-          <div class="filter-strip" role="group" aria-label="Filter projects">
-            <button type="button" class="filter-tab active" data-filter="all">All <sup>05</sup></button>
-            <button type="button" class="filter-tab" data-filter="ai">AI &amp; Vision <sup>02</sup></button>
-            <button type="button" class="filter-tab" data-filter="data">Data &amp; ML <sup>01</sup></button>
-            <button type="button" class="filter-tab" data-filter="fullstack">Full Stack <sup>02</sup></button>
+        <div class="section-head-split reveal">
+          <div>
+            <p class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Featured Work</p>
+            <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+            <p class="section-sub">Real engineering builds across computer vision, analytics, and full-stack web platforms.</p>
+          </div>
+
+          <div class="filter-glass" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-pill active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="ai">AI &amp; Vision</button>
+            <button type="button" class="filter-pill" data-filter="data">Data &amp; ML</button>
+            <button type="button" class="filter-pill" data-filter="fullstack">Full Stack</button>
           </div>
         </div>
 
-        <h2 class="section-title">Project index &amp; interactive specimen plates.</h2>
+        <div class="projects-bento">
 
-        <div class="works-split">
-          <!-- Left: Editorial numbered ledger -->
-          <div class="project-ledger" id="project-ledger" role="list">
-            <button type="button" class="ledger-row active" data-project="visionai" data-category="ai" role="listitem">
-              <span class="ledger-num">01</span>
-              <span class="ledger-main">
-                <strong>VisionAI</strong>
-                <small>Assistive Computer Vision &amp; OCR · NIELIT Ropar</small>
-              </span>
-              <span class="ledger-meta">
-                <span class="ledger-year">2026</span>
-                <span class="ledger-arrow" aria-hidden="true">→</span>
-              </span>
-            </button>
-
-            <button type="button" class="ledger-row" data-project="agriinsight" data-category="data" role="listitem">
-              <span class="ledger-num">02</span>
-              <span class="ledger-main">
-                <strong>AgriInsight Analytics</strong>
-                <small>10-Page Agriculture &amp; Mandi Platform · Streamlit &amp; SQL</small>
-              </span>
-              <span class="ledger-meta">
-                <span class="ledger-year">2026</span>
-                <span class="ledger-arrow" aria-hidden="true">→</span>
-              </span>
-            </button>
-
-            <button type="button" class="ledger-row" data-project="citycare" data-category="fullstack" role="listitem">
-              <span class="ledger-num">03</span>
-              <span class="ledger-main">
-                <strong>CityCare</strong>
-                <small>Smart City Civic Reporting · React 18, TS &amp; Firebase</small>
-              </span>
-              <span class="ledger-meta">
-                <span class="ledger-year">2026</span>
-                <span class="ledger-arrow" aria-hidden="true">→</span>
-              </span>
-            </button>
-
-            <button type="button" class="ledger-row" data-project="echomusic" data-category="fullstack" role="listitem">
-              <span class="ledger-num">04</span>
-              <span class="ledger-main">
-                <strong>EchoMusic</strong>
-                <small>Responsive Music Streaming UI · HTML, CSS &amp; Vanilla JS</small>
-              </span>
-              <span class="ledger-meta">
-                <span class="ledger-year">Live</span>
-                <span class="ledger-arrow" aria-hidden="true">→</span>
-              </span>
-            </button>
-
-            <button type="button" class="ledger-row" data-project="veloxai" data-category="ai" role="listitem">
-              <span class="ledger-num">05</span>
-              <span class="ledger-main">
-                <strong>VeloxAI</strong>
-                <small>AI Productivity Platform · Python, Flask &amp; OCR/PDF</small>
-              </span>
-              <span class="ledger-meta">
-                <span class="ledger-year">Flask</span>
-                <span class="ledger-arrow" aria-hidden="true">→</span>
-              </span>
-            </button>
-
-            <p class="ledger-hint">
-              Hover or click any row (or use <kbd>↑</kbd> <kbd>↓</kbd>) to inspect its plate.
-            </p>
-          </div>
-
-          <!-- Right: Sticky architectural specimen plate -->
-          <aside class="specimen-wrap" aria-live="polite">
-            <div class="specimen" id="specimen">
-              <div class="specimen-top">
-                <span id="specimen-tag">NIELIT ROPAR · AI &amp; VISION</span>
-                <span id="specimen-date">JUNE 2026</span>
+          <!-- VisionAI (Wide Showcase Card) -->
+          <article class="glass-card project-card project-card--wide spotlight-card reveal" data-category="ai">
+            <div class="project-visual visual-vision" aria-hidden="true">
+              <div class="vis-chrome">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <span>visionai · live camera HUD</span>
               </div>
-
-              <!-- Dynamic crisp miniature plate -->
-              <div class="specimen-canvas" id="specimen-canvas" aria-hidden="true"></div>
-
-              <div class="specimen-body">
-                <h3 id="specimen-title">VisionAI</h3>
-                <p id="specimen-desc"></p>
-                <div class="specimen-tags" id="specimen-tags"></div>
-                <div class="specimen-actions" id="specimen-actions"></div>
+              <div class="vis-vision-grid">
+                <div class="hud-box"><span>LEFT</span><strong>Clear</strong></div>
+                <div class="hud-box hud-box--warn"><span>CENTER</span><strong>Obstacle · 1.8m</strong></div>
+                <div class="hud-box"><span>RIGHT</span><strong>Path Open</strong></div>
+              </div>
+              <div class="vis-bar">
+                <span><i class="fa-solid fa-font"></i> OCR: "EXIT → FLOOR 2"</span>
+                <span class="vis-ok"><i class="fa-solid fa-volume-high"></i> Edge-TTS Active</span>
               </div>
             </div>
-          </aside>
-        </div>
-      </div>
-    </section>
 
-    <!-- ============ 02 / EXPERIENCE & EDUCATION LEDGER ============ -->
-    <section class="section section-subtle" id="experience">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow"><span class="idx">02</span> Experience &amp; Education</p>
-        </div>
-
-        <h2 class="section-title">Training, leadership &amp; academic track.</h2>
-
-        <div class="entries-ledger">
-          <article class="entry-row reveal">
-            <div class="entry-date">
-              <span>June 2026</span>
-              <small>Internship</small>
-            </div>
-            <div class="entry-role">
-              <h3>AI &amp; ML Python Intern</h3>
-              <p class="entry-org">NIELIT Ropar, Punjab · Summer Training</p>
-            </div>
-            <div class="entry-body">
-              <p>
-                Engineered <strong>VisionAI</strong> — a Python &amp; Gradio assistive vision system integrating
-                Florence-2, RapidOCR (PP-OCRv4 ONNX), OpenCV blur/gamma enhancement, frame-drift filtering,
-                Edge-TTS / SAPI5 dual-mode speech, HUD corridor overlays, and pytest verification.
+            <div class="project-info">
+              <div class="project-top-meta">
+                <span class="chip-pill chip-pill--live">NIELIT Ropar Internship</span>
+                <span class="project-date">June 2026</span>
+              </div>
+              <h3>VisionAI</h3>
+              <p class="project-role">Assistive Computer Vision &amp; OCR System</p>
+              <p class="project-desc">
+                Python &amp; Gradio assistive vision system integrating Florence-2 and RapidOCR (PP-OCRv4 ONNX)
+                for scene captioning, obstacle detection, and skewed-text OCR across images and live camera feeds.
               </p>
-              <div class="inline-tags">
+              <ul class="project-list">
+                <li>OpenCV blur/brightness assessment, adaptive gamma correction &amp; frame-drift filtering</li>
+                <li>Microsoft Edge-TTS with offline Windows SAPI5 fallback &amp; keyboard shortcuts</li>
+                <li>HUD Left/Center/Right walking corridors verified with automated pytest suite</li>
+              </ul>
+              <div class="tag-row">
                 <span>Python</span><span>Gradio</span><span>Florence-2</span><span>RapidOCR</span><span>OpenCV</span><span>Pytest</span>
               </div>
-            </div>
-          </article>
-
-          <article class="entry-row reveal">
-            <div class="entry-date">
-              <span>2024 — Present</span>
-              <small>Leadership</small>
-            </div>
-            <div class="entry-role">
-              <h3>Head Event &amp; Production Coordinator</h3>
-              <p class="entry-org">College Technical &amp; Cultural Fests · IKGPTU</p>
-            </div>
-            <div class="entry-body">
-              <p>
-                Directed stage flow and AV operations while supervising 15–20 student volunteers across
-                registration, backstage prep, and live transitions. Maintained run-of-show schedules,
-                shift rosters, and digital check-in workflows in MS Excel and Google Workspace.
-              </p>
-              <div class="inline-tags">
-                <span>Operations</span><span>AV Cues</span><span>Team of 15–20</span><span>Excel &amp; Sheets</span>
+              <div class="project-btns">
+                <button type="button" class="btn btn-glow btn-sm" data-open-modal="visionai">
+                  <span>Case Study</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <a href="https://github.com/rajvardhan0105/VisionAI" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
               </div>
             </div>
           </article>
 
-          <article class="entry-row reveal">
-            <div class="entry-date">
-              <span>2024 — 2028</span>
-              <small>Expected</small>
+          <!-- AgriInsight Analytics -->
+          <article class="glass-card project-card spotlight-card reveal" data-category="data">
+            <div class="project-visual visual-agri" aria-hidden="true">
+              <div class="vis-chrome">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <span>agriinsight · streamlit</span>
+              </div>
+              <div class="vis-kpis">
+                <div><span>Dashboard</span><strong>10 Pages</strong></div>
+                <div><span>Nulls</span><strong>Preserved</strong></div>
+                <div><span>RBAC</span><strong>3 Roles</strong></div>
+              </div>
+              <div class="vis-bars">
+                <span style="height:36%"></span>
+                <span style="height:56%"></span>
+                <span style="height:44%"></span>
+                <span style="height:70%"></span>
+                <span style="height:60%"></span>
+                <span style="height:86%" class="glow-bar"></span>
+                <span style="height:76%" class="glow-bar"></span>
+                <span style="height:96%" class="glow-bar"></span>
+              </div>
             </div>
-            <div class="entry-role">
-              <h3>B.Tech in Computer Science &amp; Engineering</h3>
-              <p class="entry-org">I.K. Gujral Punjab Technical University (IKGPTU), Punjab</p>
-            </div>
-            <div class="entry-body">
-              <p>
-                Relevant coursework: Data Structures &amp; Algorithms, Database Management Systems (DBMS),
-                Software Engineering, and AI &amp; Machine Learning.
+
+            <div class="project-info">
+              <div class="project-top-meta">
+                <span class="chip-pill chip-pill--cyan">Data &amp; ML</span>
+                <span class="project-date">Nov 2026</span>
+              </div>
+              <h3>AgriInsight Analytics</h3>
+              <p class="project-role">10-Page Agriculture &amp; Mandi Analytics Platform</p>
+              <p class="project-desc">
+                Consolidates crop production, weather, soil health, and mandi prices inside normalized
+                MySQL/SQLite schemas with explicit NULL preservation, Argon2 RBAC, forecasting &amp; PDF/Excel exports.
               </p>
-              <div class="inline-tags">
-                <span>DSA</span><span>DBMS</span><span>Software Engineering</span><span>AI &amp; ML</span>
+              <div class="tag-row">
+                <span>Python</span><span>Streamlit</span><span>MySQL/SQLite</span><span>Pandas</span><span>Scikit-learn</span><span>Pytest</span>
+              </div>
+              <div class="project-btns">
+                <button type="button" class="btn btn-glow btn-sm" data-open-modal="agriinsight">
+                  <span>Case Study</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
               </div>
             </div>
           </article>
+
+          <!-- CityCare -->
+          <article class="glass-card project-card spotlight-card reveal" data-category="fullstack">
+            <div class="project-visual visual-city" aria-hidden="true">
+              <div class="vis-chrome">
+                <div class="code-dots"><span></span><span></span><span></span></div>
+                <span>citycare · portal</span>
+              </div>
+              <div class="vis-map">
+                <span class="map-pin mp-1"></span>
+                <span class="map-pin mp-2"></span>
+                <span class="map-pin mp-3"></span>
+                <span class="map-badge">Leaflet Geo-Tag Map</span>
+              </div>
+              <div class="vis-feed">
+                <div><strong>#CC-1042</strong><span>In Progress</span></div>
+                <div><strong>#CC-1041</strong><span class="warn">SLA · 4h</span></div>
+                <div><strong>#CC-1039</strong><span class="ok">Resolved</span></div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-top-meta">
+                <span class="chip-pill chip-pill--violet">Full Stack</span>
+                <span class="project-date">Civic App</span>
+              </div>
+              <h3>CityCare</h3>
+              <p class="project-role">Smart City Issue Reporting &amp; Management</p>
+              <p class="project-desc">
+                React 18, TypeScript &amp; Firebase civic reporting platform with separate Citizen and Admin
+                portals, Leaflet geo-tagging, SLA countdowns, Zod validation, offline demo store &amp; Vitest.
+              </p>
+              <div class="tag-row">
+                <span>React 18</span><span>TypeScript</span><span>Firebase</span><span>Leaflet</span><span>Recharts</span><span>Vitest</span>
+              </div>
+              <div class="project-btns">
+                <button type="button" class="btn btn-glow btn-sm" data-open-modal="citycare">
+                  <span>Case Study</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- EchoMusic -->
+          <article class="glass-card project-card project-card--compact spotlight-card reveal" data-category="fullstack">
+            <div class="compact-head">
+              <span class="tile-icon tile-icon--teal"><i class="fa-solid fa-music" aria-hidden="true"></i></span>
+              <div class="eq-mini" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <h3>EchoMusic</h3>
+            <p class="project-role">Spotify-Inspired Streaming Interface</p>
+            <p class="project-desc">Responsive zero-framework music streaming UI with playlist browsing and custom audio playback controls.</p>
+            <div class="tag-row"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GH Pages</span></div>
+            <div class="project-btns">
+              <a href="https://rajvardhan0105.github.io/EchoMusic/" target="_blank" rel="noopener noreferrer" class="btn btn-glow btn-sm">
+                <span>Live Demo</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+              <button type="button" class="btn btn-glass btn-sm" data-open-modal="echomusic"><span>Details</span></button>
+            </div>
+          </article>
+
+          <!-- VeloxAI -->
+          <article class="glass-card project-card project-card--compact spotlight-card reveal" data-category="ai">
+            <div class="compact-head">
+              <span class="tile-icon tile-icon--indigo"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span>
+              <span class="chip-pill">Flask · AI</span>
+            </div>
+            <h3>VeloxAI</h3>
+            <p class="project-role">AI-Powered Productivity Platform</p>
+            <p class="project-desc">Modular Flask platform with secure authentication, AI chat, OCR, PDF analysis, and SQL storage.</p>
+            <div class="tag-row"><span>Python</span><span>Flask</span><span>SQL</span><span>OCR / PDF</span></div>
+            <div class="project-btns">
+              <button type="button" class="btn btn-glow btn-sm" data-open-modal="veloxai">
+                <span>Case Study</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+              <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- ============ 03 / ABOUT MONOGRAPH ============ -->
+    <!-- ============ ABOUT & JOURNEY BENTO ============ -->
     <section class="section" id="about">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow"><span class="idx">03</span> About</p>
+        <div class="section-head reveal">
+          <p class="eyebrow"><i class="fa-solid fa-user" aria-hidden="true"></i> About &amp; Journey</p>
+          <h2 class="section-title">Engineering with <span class="gradient-text">clarity &amp; rigor</span></h2>
         </div>
 
-        <div class="about-split">
-          <blockquote class="pull-quote reveal">
-            “Software that earns trust — <span class="accent-text">validated data</span>, tested pipelines, and clear interfaces.”
-          </blockquote>
-
-          <div class="about-details reveal">
-            <p class="body-lg">
-              I'm Rajvardhan Singh, a B.Tech CSE undergraduate based in Jalandhar, Punjab (home base:
-              Nagina, UP). I enjoy owning the full engineering loop — from normalized schemas and
-              model inference pipelines to sharp, accessible web interfaces.
+        <div class="about-bento">
+          <article class="glass-card about-card about-bio spotlight-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I'm <strong>Rajvardhan Singh</strong>, a B.Tech Computer Science and Engineering student
+              (2024–2028) at <strong>I.K. Gujral Punjab Technical University (IKGPTU)</strong>, based
+              in Jalandhar, Punjab (home base: Nagina, UP).
             </p>
+            <p>
+              Through hands-on projects and summer training at <strong>NIELIT Ropar</strong>, I focus on
+              building dependable Python backends, applied AI &amp; computer vision workflows, and clean
+              React/TypeScript interfaces — always prioritizing data integrity, security, and automated tests.
+            </p>
+            <div class="about-meta-pills">
+              <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Jalandhar, Punjab (IST)</span>
+              <span><i class="fa-solid fa-language" aria-hidden="true"></i> English · Hindi · Punjabi</span>
+            </div>
+          </article>
 
-            <div class="principles">
-              <div class="principle">
-                <span class="p-idx">01</span>
+          <article class="glass-card about-card spotlight-card reveal">
+            <h3>Experience Timeline</h3>
+            <div class="mini-timeline">
+              <div class="mt-item">
+                <span class="mt-dot mt-dot--glow"></span>
                 <div>
-                  <h4>Data Integrity &amp; Security</h4>
-                  <p>Schema validation, explicit NULL preservation, Argon2 hashing, RBAC, and Firestore security rules.</p>
+                  <span class="mt-date">November 2026</span>
+                  <strong>AgriInsight Analytics</strong>
+                  <p>10-page Streamlit + SQL platform with Argon2 RBAC &amp; pytest.</p>
                 </div>
               </div>
-              <div class="principle">
-                <span class="p-idx">02</span>
+              <div class="mt-item">
+                <span class="mt-dot"></span>
                 <div>
-                  <h4>Applied AI Engineering</h4>
-                  <p>Practical OpenCV preprocessing, Florence-2 captioning, RapidOCR, and honest baseline forecasting.</p>
+                  <span class="mt-date">June 2026</span>
+                  <strong>AI &amp; ML Python Intern · NIELIT Ropar</strong>
+                  <p>Built VisionAI assistive vision system (Florence-2, RapidOCR, OpenCV).</p>
                 </div>
               </div>
-              <div class="principle">
-                <span class="p-idx">03</span>
+              <div class="mt-item">
+                <span class="mt-dot"></span>
                 <div>
-                  <h4>Automated Verification</h4>
-                  <p>Unit and integration suites in pytest and Vitest covering validation, KPIs, spatial logic, and UI.</p>
+                  <span class="mt-date">2024 — 2028</span>
+                  <strong>B.Tech CSE · IKGPTU &amp; Fest Coordinator</strong>
+                  <p>DSA, DBMS, SE, AI/ML + leading 15–20 event volunteers.</p>
                 </div>
               </div>
             </div>
+          </article>
 
-            <p class="lang-note">
-              <strong>LANGUAGES:</strong> English (Fluent) · Hindi (Fluent) · Punjabi (Basic conversational)
-            </p>
-          </div>
+          <article class="glass-card about-card about-principles spotlight-card reveal">
+            <div class="principle-grid">
+              <div>
+                <span class="tile-icon tile-icon--indigo"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+                <h4>Data Integrity &amp; Security</h4>
+                <p>Schema validation, explicit NULL preservation, Argon2 hashing, RBAC, and Firestore rules.</p>
+              </div>
+              <div>
+                <span class="tile-icon tile-icon--cyan"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+                <h4>Applied AI Systems</h4>
+                <p>OpenCV enhancement, Florence-2 captioning, RapidOCR ONNX, and baseline forecasting.</p>
+              </div>
+              <div>
+                <span class="tile-icon tile-icon--teal"><i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i></span>
+                <h4>Automated Testing</h4>
+                <p>Pytest and Vitest suites validating ingestion, KPIs, spatial corridors, and UI components.</p>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ 04 / TECHNICAL STACK SPEC TABLE ============ -->
-    <section class="section section-subtle" id="stack">
+    <!-- ============ SKILLS GLASS GRID ============ -->
+    <section class="section" id="skills">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow"><span class="idx">04</span> Technical Stack</p>
+        <div class="section-head reveal">
+          <p class="eyebrow"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Toolkit</p>
+          <h2 class="section-title">Technical <span class="gradient-text">Stack</span></h2>
+          <p class="section-sub">The languages, frameworks, ML models, databases, and testing tools I ship with.</p>
         </div>
 
-        <h2 class="section-title">Specification sheet.</h2>
+        <div class="skills-bento">
+          <article class="glass-card skill-card spotlight-card reveal">
+            <div class="skill-head">
+              <span class="tile-icon tile-icon--indigo"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+              <div>
+                <h3>Languages &amp; Web UI</h3>
+                <p>Full-stack &amp; rapid dashboards</p>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span>
+              <span>HTML5</span><span>CSS3</span><span>React 18</span><span>Flask</span>
+              <span>Streamlit</span><span>Gradio</span><span>Tailwind CSS</span><span>Leaflet</span><span>Recharts</span>
+            </div>
+          </article>
 
-        <div class="spec-table">
-          <div class="spec-row reveal">
-            <span class="spec-k">01 / LANGUAGES</span>
-            <div class="spec-v">
-              <span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>HTML5</span><span>CSS3</span>
+          <article class="glass-card skill-card spotlight-card reveal">
+            <div class="skill-head">
+              <span class="tile-icon tile-icon--cyan"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+              <div>
+                <h3>Data &amp; AI / ML</h3>
+                <p>Computer vision, OCR &amp; analytics</p>
+              </div>
             </div>
-          </div>
-          <div class="spec-row reveal">
-            <span class="spec-k">02 / WEB &amp; UI</span>
-            <div class="spec-v">
-              <span>React 18</span><span>Flask</span><span>Streamlit</span><span>Gradio</span><span>Tailwind CSS</span><span>Leaflet</span><span>Recharts</span>
+            <div class="tag-row">
+              <span>NumPy</span><span>Pandas</span><span>Scikit-learn</span>
+              <span>OpenAI / Gemini API</span><span>OpenCV</span><span>Florence-2</span><span>RapidOCR</span>
             </div>
-          </div>
-          <div class="spec-row reveal">
-            <span class="spec-k">03 / DATA &amp; AI/ML</span>
-            <div class="spec-v">
-              <span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>OpenAI / Gemini API</span><span>OpenCV</span><span>Florence-2</span><span>RapidOCR</span>
+          </article>
+
+          <article class="glass-card skill-card spotlight-card reveal">
+            <div class="skill-head">
+              <span class="tile-icon tile-icon--violet"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+              <div>
+                <h3>Databases &amp; Cloud</h3>
+                <p>Relational schemas &amp; serverless</p>
+              </div>
             </div>
-          </div>
-          <div class="spec-row reveal">
-            <span class="spec-k">04 / DATABASES &amp; CLOUD</span>
-            <div class="spec-v">
-              <span>MySQL</span><span>SQLite</span><span>Firebase Auth</span><span>Firestore</span><span>Storage &amp; Cloud Functions</span><span>REST APIs</span>
+            <div class="tag-row">
+              <span>MySQL</span><span>SQLite</span><span>Firebase Auth</span>
+              <span>Firestore</span><span>Storage &amp; Cloud Functions</span><span>REST APIs</span>
             </div>
-          </div>
-          <div class="spec-row reveal">
-            <span class="spec-k">05 / TESTING &amp; DEPLOY</span>
-            <div class="spec-v">
-              <span>Pytest</span><span>Vitest</span><span>Git</span><span>GitHub</span><span>Render</span><span>Vercel</span>
+          </article>
+
+          <article class="glass-card skill-card spotlight-card reveal">
+            <div class="skill-head">
+              <span class="tile-icon tile-icon--teal"><i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i></span>
+              <div>
+                <h3>Testing &amp; Deployment</h3>
+                <p>Automated QA &amp; hosting</p>
+              </div>
             </div>
-          </div>
+            <div class="tag-row">
+              <span>Pytest</span><span>Vitest</span><span>Git</span>
+              <span>GitHub</span><span>Render</span><span>Vercel</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ 05 / RESUME TEAR-SHEET ============ -->
+    <!-- ============ RESUME GLASS CARD ============ -->
     <section class="section" id="resume">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow"><span class="idx">05</span> Curriculum Vitae</p>
-        </div>
-
-        <div class="cv-sheet reveal">
-          <div class="cv-corner" aria-hidden="true">PDF · 1 PAGE</div>
-          <div class="cv-top">
+        <div class="glass-card resume-glass spotlight-card reveal">
+          <div class="resume-top">
             <div>
+              <span class="chip-pill chip-pill--live">1-Page PDF Resume</span>
               <h2>Rajvardhan Singh</h2>
               <p>B.Tech CSE Undergraduate · Python, Full Stack &amp; Applied AI/ML · IKGPTU (2024–2028)</p>
             </div>
-            <div class="cv-actions">
-              <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer" class="action-outline">
+            <div class="project-btns">
+              <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+                <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
                 <span>Preview PDF</span>
-                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               </a>
-              <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="action-solid">
-                <span>Download PDF</span>
+              <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="btn btn-glow">
                 <i class="fa-solid fa-download" aria-hidden="true"></i>
+                <span>Download PDF</span>
               </a>
             </div>
           </div>
 
-          <div class="cv-cols">
+          <div class="resume-cols">
             <div>
-              <h3>Highlights</h3>
-              <ul>
-                <li><strong>NIELIT Ropar (June 2026)</strong> — AI &amp; ML Python Intern; built VisionAI assistive CV &amp; OCR system.</li>
-                <li><strong>AgriInsight Analytics (Nov 2026)</strong> — 10-page Streamlit + MySQL/SQLite platform with Argon2 RBAC.</li>
-                <li><strong>CityCare</strong> — React 18, TypeScript &amp; Firebase smart-city issue reporting portal.</li>
+              <h4>Experience &amp; Highlights</h4>
+              <ul class="project-list">
+                <li><strong>AI &amp; ML Python Intern — NIELIT Ropar</strong> (June 2026) · Built VisionAI assistive CV &amp; OCR system.</li>
+                <li><strong>AgriInsight Analytics</strong> (Nov 2026) · 10-page Streamlit + MySQL/SQLite analytics platform.</li>
+                <li><strong>CityCare</strong> · React 18, TypeScript &amp; Firebase smart-city civic issue portal.</li>
               </ul>
             </div>
             <div>
-              <h3>Education &amp; Contact</h3>
-              <ul>
-                <li><strong>IKGPTU, Punjab</strong> — B.Tech CSE, 2024–2028 (Expected)</li>
-                <li><strong>Location</strong> — Jalandhar, Punjab, India (IST)</li>
-                <li><strong>Links</strong> — github.com/rajvardhan0105 · linkedin.com/in/rajvardhan-singh-</li>
+              <h4>Education &amp; Details</h4>
+              <ul class="project-list">
+                <li><strong>I.K. Gujral Punjab Technical University (IKGPTU)</strong> · B.Tech CSE, 2024–2028</li>
+                <li>Coursework: DSA, DBMS, Software Engineering, AI &amp; Machine Learning</li>
+                <li>Jalandhar, Punjab, India · github.com/rajvardhan0105 · linkedin.com/in/rajvardhan-singh-</li>
               </ul>
             </div>
           </div>
@@ -532,80 +632,90 @@
       </div>
     </section>
 
-    <!-- ============ 06 / CONTACT ============ -->
-    <section class="section section-subtle" id="contact">
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow"><span class="idx">06</span> Contact</p>
+        <div class="section-head reveal">
+          <p class="eyebrow"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact</p>
+          <h2 class="section-title">Let's build something <span class="gradient-text">amazing</span></h2>
+          <p class="section-sub">Open to software engineering internships, AI/ML roles, and select collaborations.</p>
         </div>
 
-        <h2 class="contact-headline">
-          Let's build something <span class="accent-text">reliable.</span>
-        </h2>
+        <div class="contact-bento">
+          <div class="contact-list reveal">
+            <div class="glass-card contact-tile spotlight-card">
+              <div class="contact-left">
+                <span class="tile-icon tile-icon--indigo"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:rajvardhanrajput965@gmail.com" class="contact-val">rajvardhanrajput965@gmail.com</a>
+                </div>
+              </div>
+              <button type="button" class="copy-pill" data-copy="rajvardhanrajput965@gmail.com">Copy</button>
+            </div>
 
-        <div class="contact-split">
-          <div class="channel-ledger">
-            <div class="channel-row">
-              <div>
-                <span class="channel-k">EMAIL</span>
-                <a href="mailto:rajvardhanrajput965@gmail.com" class="channel-v">rajvardhanrajput965@gmail.com</a>
+            <div class="glass-card contact-tile spotlight-card">
+              <div class="contact-left">
+                <span class="tile-icon tile-icon--cyan"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+919068281460" class="contact-val">+91 90682 81460</a>
+                </div>
               </div>
-              <button type="button" class="copy-link" data-copy="rajvardhanrajput965@gmail.com">Copy</button>
+              <button type="button" class="copy-pill" data-copy="+91 90682 81460">Copy</button>
             </div>
-            <div class="channel-row">
-              <div>
-                <span class="channel-k">PHONE</span>
-                <a href="tel:+919068281460" class="channel-v">+91 90682 81460</a>
+
+            <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="glass-card contact-tile spotlight-card">
+              <div class="contact-left">
+                <span class="tile-icon tile-icon--violet"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-val">github.com/rajvardhan0105</span>
+                </div>
               </div>
-              <button type="button" class="copy-link" data-copy="+91 90682 81460">Copy</button>
-            </div>
-            <div class="channel-row">
-              <div>
-                <span class="channel-k">GITHUB</span>
-                <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="channel-v">github.com/rajvardhan0105</a>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-ext" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer" class="glass-card contact-tile spotlight-card">
+              <div class="contact-left">
+                <span class="tile-icon tile-icon--teal"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-val">linkedin.com/in/rajvardhan-singh-</span>
+                </div>
               </div>
-              <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="ext-mark" aria-label="Open GitHub">↗</a>
-            </div>
-            <div class="channel-row">
-              <div>
-                <span class="channel-k">LINKEDIN</span>
-                <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer" class="channel-v">linkedin.com/in/rajvardhan-singh-</a>
-              </div>
-              <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer" class="ext-mark" aria-label="Open LinkedIn">↗</a>
-            </div>
-            <p class="contact-loc">Jalandhar, Punjab, India · IST (UTC+5:30) · Open to internships &amp; full-stack / AI roles.</p>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-ext" aria-hidden="true"></i>
+            </a>
           </div>
 
-          <form class="dispatch-form" id="contact-form" novalidate>
-            <div class="field-pair">
-              <div class="field">
-                <label for="form-name">NAME</label>
+          <form class="glass-card contact-form spotlight-card reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="form-name">Name</label>
                 <input type="text" id="form-name" name="name" placeholder="Your name" required autocomplete="name" />
                 <span class="field-err" id="error-name"></span>
               </div>
-              <div class="field">
-                <label for="form-email">EMAIL</label>
+              <div class="form-field">
+                <label for="form-email">Email</label>
                 <input type="email" id="form-email" name="email" placeholder="you@company.com" required autocomplete="email" />
                 <span class="field-err" id="error-email"></span>
               </div>
             </div>
-            <div class="field">
-              <label for="form-subject">SUBJECT</label>
+            <div class="form-field">
+              <label for="form-subject">Subject</label>
               <input type="text" id="form-subject" name="subject" placeholder="Internship, role, or project inquiry" required />
               <span class="field-err" id="error-subject"></span>
             </div>
-            <div class="field">
-              <label for="form-message">MESSAGE</label>
-              <textarea id="form-message" name="message" rows="4" placeholder="Tell me about the team, problem, or project..." required></textarea>
+            <div class="form-field">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" rows="4" placeholder="Tell me about what you're building..." required></textarea>
               <span class="field-err" id="error-message"></span>
             </div>
-            <div class="form-foot">
-              <button type="submit" class="action-solid">
-                <span>Send Message</span>
-                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-              </button>
-              <span class="form-note">Opens your email client ready to send.</span>
-            </div>
+            <button type="submit" class="btn btn-glow btn-block">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </button>
+            <p class="form-note">Opens your default email client ready to send.</p>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -614,48 +724,64 @@
 
   </main>
 
-  <!-- ============ COLOPHON FOOTER ============ -->
-  <footer class="colophon">
-    <div class="container colophon-inner">
-      <span>© <span id="footer-year">2026</span> Rajvardhan Singh</span>
-      <span>Built with HTML, CSS &amp; Vanilla JavaScript · Press <kbd>T</kbd> for theme</span>
-      <a href="#top" class="back-top">Back to top ↑</a>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-badge">RS</span>
+        <span>© <span id="footer-year">2026</span> Rajvardhan Singh</span>
+      </div>
+      <div class="footer-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/rajvardhan-singh-" target="_blank" rel="noopener noreferrer" class="icon-pill" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:rajvardhanrajput965@gmail.com" class="icon-pill" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
     </div>
   </footer>
 
   <!-- ============ CASE STUDY MODAL ============ -->
   <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-sheet">
-      <div class="modal-top">
+    <div class="modal-card glass-card">
+      <div class="modal-head">
         <div>
-          <span class="modal-tag" id="modal-tag">PROJECT</span>
-          <h3 id="modal-title">Project</h3>
+          <span class="chip-pill chip-pill--live" id="modal-tag">Project</span>
+          <h3 id="modal-title">Title</h3>
           <p id="modal-subtitle"></p>
         </div>
-        <button type="button" class="modal-close" id="modal-close" aria-label="Close case study">
+        <button type="button" class="icon-pill" id="modal-close" aria-label="Close modal">
           <i class="fa-solid fa-xmark" aria-hidden="true"></i>
         </button>
       </div>
-      <div class="modal-content">
-        <div class="modal-block">
-          <h4>OVERVIEW</h4>
+      <div class="modal-body">
+        <div>
+          <h4>Overview</h4>
           <p id="modal-overview"></p>
         </div>
-        <div class="modal-block">
-          <h4>KEY ENGINEERING HIGHLIGHTS</h4>
-          <ul id="modal-highlights"></ul>
+        <div>
+          <h4>Engineering Highlights</h4>
+          <ul class="project-list" id="modal-highlights"></ul>
         </div>
-        <div class="modal-block">
-          <h4>STACK</h4>
-          <div class="specimen-tags" id="modal-tech"></div>
+        <div>
+          <h4>Stack</h4>
+          <div class="tag-row" id="modal-tech"></div>
         </div>
       </div>
-      <div class="modal-bottom" id="modal-footer"></div>
+      <div class="modal-foot" id="modal-footer"></div>
     </div>
   </div>
 
-  <!-- Toast -->
+  <!-- Toast & Back to Top -->
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <button type="button" class="back-top icon-pill" id="back-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
 
   <script src="script.js" defer></script>
 </body>

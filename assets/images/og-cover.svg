@@ -1,28 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
-    <pattern id="g" width="64" height="64" patternUnits="userSpaceOnUse">
-      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#141413" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
+    <radialGradient id="o1" cx="20%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#060812" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="o2" cx="88%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#060812" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="txt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
   </defs>
 
-  <rect width="1200" height="630" fill="#F6F4EF"/>
-  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect width="1200" height="630" fill="#060812"/>
+  <rect width="1200" height="630" fill="url(#o1)"/>
+  <rect width="1200" height="630" fill="url(#o2)"/>
 
-  <!-- Top meta bar -->
-  <line x1="64" y1="68" x2="1136" y2="68" stroke="#141413" stroke-opacity="0.22" stroke-width="1"/>
-  <circle cx="74" cy="96" r="5" fill="#D13B1E"/>
-  <text x="90" y="101" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="500" fill="#141413" letter-spacing="1.5">EDITION 2026  ·  B.TECH CSE · IKGPTU (2024–2028)</text>
-  <text x="1136" y="101" font-family="'JetBrains Mono', monospace" font-size="14" fill="#46443F" text-anchor="end" letter-spacing="1.2">JALANDHAR, IN</text>
-  <line x1="64" y1="124" x2="1136" y2="124" stroke="#141413" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="64" y="64" width="1072" height="502" rx="30" fill="#101426" fill-opacity="0.65" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
 
-  <!-- Monumental display type -->
-  <text x="64" y="295" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="128" font-weight="700" fill="#141413" letter-spacing="-6">RAJVARDHAN</text>
-  <text x="172" y="422" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="128" font-weight="700" fill="#141413" letter-spacing="-6">SINGH</text>
-  <circle cx="566" cy="406" r="14" fill="#D13B1E"/>
+  <circle cx="130" cy="130" r="24" fill="url(#btn)"/>
+  <text x="130" y="137" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">RS</text>
 
-  <!-- Bottom rule & metadata -->
-  <line x1="64" y1="478" x2="1136" y2="478" stroke="#141413" stroke-opacity="0.22" stroke-width="1"/>
-  <text x="64" y="520" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="500" fill="#D13B1E" letter-spacing="1.2">PYTHON, FULL STACK &amp; APPLIED AI/ML</text>
-  <text x="64" y="554" font-family="'Inter', system-ui, sans-serif" font-size="22" fill="#46443F">NIELIT Ropar Intern  ·  VisionAI  ·  AgriInsight Analytics  ·  CityCare</text>
-  <text x="1136" y="554" font-family="'JetBrains Mono', monospace" font-size="15" fill="#706D66" text-anchor="end">rajvardhan0105.github.io/My-Portfolio</text>
+  <rect x="172" y="112" width="320" height="36" rx="18" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.35"/>
+  <circle cx="194" cy="130" r="5" fill="#10B981"/>
+  <text x="210" y="135" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="500" fill="#A7F3D0">B.Tech CSE · IKGPTU (2024–2028)</text>
+
+  <text x="106" y="290" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="78" font-weight="700" fill="#F8FAFC" letter-spacing="-2.5">Rajvardhan Singh</text>
+  <text x="106" y="352" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="38" font-weight="600" fill="url(#txt)" letter-spacing="-1">Python, Full Stack &amp; Applied AI/ML.</text>
+
+  <text x="106" y="418" font-family="'Inter', system-ui, sans-serif" font-size="21" fill="#A5B4CB">NIELIT Ropar Intern  ·  VisionAI  ·  AgriInsight Analytics  ·  CityCare</text>
+
+  <text x="106" y="516" font-family="'JetBrains Mono', monospace" font-size="15" fill="#6E7E9C">rajvardhan0105.github.io/My-Portfolio</text>
+  <text x="1094" y="516" font-family="'JetBrains Mono', monospace" font-size="15" fill="#818CF8" text-anchor="end">github.com/rajvardhan0105</text>
 </svg>
