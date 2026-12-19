@@ -90,7 +90,7 @@ python generate_resume.py
 - **Email:** [rajvardhanrajput965@gmail.com](mailto:rajvardhanrajput965@gmail.com)
 - **Phone:** +91 90682 81460
 - **GitHub:** [github.com/rajvardhan0105](https://github.com/rajvardhan0105)
-- **LinkedIn:** [linkedin.com/in/rajvardhan-tech](https://www.linkedin.com/in/rajvardhan-tech)
+- **LinkedIn:** [linkedin.com/in/rajvardhan-tech](https://www.linkedin.com/in/rajvardhan-tech-)
 - **Live Site:** [rajvardhan0105.github.io/My-Portfolio](https://rajvardhan0105.github.io/My-Portfolio/)
 
 ---
