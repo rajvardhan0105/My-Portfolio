@@ -198,7 +198,7 @@ def build_resume(output_path: str):
     # Contact line
     contact_info = (
         'rajvardhanrajput965@gmail.com  ·  +91 90682 81460  ·  '
-        'github.com/rajvardhan0105  ·  linkedin.com/in/rajvardhan-tech'
+        'github.com/rajvardhan0105  ·  linkedin.com/in/rajvardhan-singh-'
     )
     story.append(Paragraph(contact_info, contact_style))
     story.append(Spacer(1, 4))
@@ -403,7 +403,7 @@ def build_resume(output_path: str):
     # ════════════════════════════════════════════════════════════════════════
     story.append(HRFlowable(width=W, thickness=0.5, color=C_BORDER, spaceAfter=6))
     story.append(Paragraph(
-        'github.com/rajvardhan0105  ·  linkedin.com/in/rajvardhan-tech  ·  '
+        'github.com/rajvardhan0105  ·  linkedin.com/in/rajvardhan-singh-  ·  '
         'rajvardhanrajput965@gmail.com  ·  +91 90682 81460',
         ParagraphStyle(
             'Footer', fontName='Helvetica', fontSize=7.5, textColor=C_MUTED,

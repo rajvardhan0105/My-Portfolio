@@ -8,7 +8,7 @@ Building reliable full-stack software, Python/Flask backends, and applied machin
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-rajvardhan0105.github.io-4F46E5?style=flat-square&logo=githubpages&logoColor=white)](https://rajvardhan0105.github.io/My-Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-rajvardhan0105-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/rajvardhan0105)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rajvardhan--tech-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajvardhan-tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajvardhan-singh-)
 
 </div>
 
@@ -90,7 +90,7 @@ python generate_resume.py
 - **Email:** [rajvardhanrajput965@gmail.com](mailto:rajvardhanrajput965@gmail.com)
 - **Phone:** +91 90682 81460
 - **GitHub:** [github.com/rajvardhan0105](https://github.com/rajvardhan0105)
-- **LinkedIn:** [linkedin.com/in/rajvardhan-tech](https://www.linkedin.com/in/rajvardhan-tech-)
+- **LinkedIn:** [linkedin.com/in/rajvardhan-singh-](https://www.linkedin.com/in/rajvardhan-singh-)
 - **Live Site:** [rajvardhan0105.github.io/My-Portfolio](https://rajvardhan0105.github.io/My-Portfolio/)
 
 ---

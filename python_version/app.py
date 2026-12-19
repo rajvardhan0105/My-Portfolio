@@ -46,7 +46,7 @@ DATA = {
     "email": "rajvardhanrajput965@gmail.com",
     "phone": "+91 90682 81460",
     "github": "https://github.com/rajvardhan0105",
-    "linkedin": "https://www.linkedin.com/in/rajvardhan-tech",
+    "linkedin": "https://www.linkedin.com/in/rajvardhan-singh-",
 
     "about": (
         "Full stack developer based in India who builds software at the intersection of "
