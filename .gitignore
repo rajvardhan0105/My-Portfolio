@@ -1,0 +1,18 @@
+# Python / PyInstaller build artifacts
+python_version/build/
+python_version/dist/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

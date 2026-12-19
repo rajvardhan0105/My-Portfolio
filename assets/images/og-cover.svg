@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="glow" cx="75%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#27272A" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#18181B" stop-opacity="0.4"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#09090B"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#111318" fill-opacity="0.72" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Monogram badge -->
+  <rect x="96" y="102" width="52" height="52" rx="12" fill="#18181B" stroke="#3F3F46" stroke-width="1.2"/>
+  <text x="122" y="135" font-family="'JetBrains Mono', monospace" font-size="20" font-weight="700" fill="#F4F4F5" text-anchor="middle">RS</text>
+
+  <!-- Availability pill -->
+  <rect x="166" y="111" width="276" height="34" rx="17" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.35"/>
+  <circle cx="188" cy="128" r="4.5" fill="#10B981"/>
+  <text x="204" y="133" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="500" fill="#A7F3D0">Full Stack &amp; AI/ML Developer</text>
+
+  <!-- Headline -->
+  <text x="96" y="275" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="76" font-weight="700" fill="#F4F4F5" letter-spacing="-2">Rajvardhan Singh</text>
+  <text x="96" y="340" font-family="'Inter', system-ui, sans-serif" font-size="28" font-weight="400" fill="#A1A1AA">Building full-stack software &amp; applied AI products.</text>
+
+  <!-- Stack tags -->
+  <g font-family="'JetBrains Mono', monospace" font-size="15" fill="#D4D4D8">
+    <rect x="96" y="405" width="96" height="38" rx="10" fill="#18181B" stroke="#27272A"/>
+    <text x="144" y="429" text-anchor="middle">Python</text>
+    <rect x="206" y="405" width="88" height="38" rx="10" fill="#18181B" stroke="#27272A"/>
+    <text x="250" y="429" text-anchor="middle">Flask</text>
+    <rect x="308" y="405" width="124" height="38" rx="10" fill="#18181B" stroke="#27272A"/>
+    <text x="370" y="429" text-anchor="middle">JavaScript</text>
+    <rect x="446" y="405" width="98" height="38" rx="10" fill="#18181B" stroke="#27272A"/>
+    <text x="495" y="429" text-anchor="middle">AI / ML</text>
+  </g>
+
+  <!-- Right subtle code block -->
+  <rect x="760" y="138" width="340" height="330" rx="16" fill="#0B0D12" stroke="#27272A" stroke-width="1.2"/>
+  <circle cx="786" cy="166" r="5" fill="#3F3F46"/>
+  <circle cx="806" cy="166" r="5" fill="#3F3F46"/>
+  <circle cx="826" cy="166" r="5" fill="#3F3F46"/>
+  <line x1="760" y1="190" x2="1100" y2="190" stroke="#27272A" stroke-width="1"/>
+  <g font-family="'JetBrains Mono', monospace" font-size="14" fill="#A1A1AA">
+    <text x="786" y="232"><tspan fill="#818CF8">engineer</tspan> = {</text>
+    <text x="808" y="264"><tspan fill="#E4E4E7">"name"</tspan>: <tspan fill="#6EE7B7">"Rajvardhan"</tspan>,</text>
+    <text x="808" y="296"><tspan fill="#E4E4E7">"focus"</tspan>: <tspan fill="#6EE7B7">"Full Stack · AI"</tspan>,</text>
+    <text x="808" y="328"><tspan fill="#E4E4E7">"builds"</tspan>: [</text>
+    <text x="832" y="360"><tspan fill="#6EE7B7">"VeloxAI"</tspan>,</text>
+    <text x="832" y="392"><tspan fill="#6EE7B7">"EchoMusic"</tspan></text>
+    <text x="808" y="424">]</text>
+    <text x="786" y="450">}</text>
+  </g>
+
+  <!-- Footer URL -->
+  <text x="96" y="528" font-family="'JetBrains Mono', monospace" font-size="16" fill="#71717A">rajvardhan0105.github.io/My-Portfolio</text>
+  <text x="1100" y="528" font-family="'JetBrains Mono', monospace" font-size="16" fill="#818CF8" text-anchor="end">github.com/rajvardhan0105</text>
+</svg>

@@ -1,0 +1,29 @@
+# Rajvardhan Singh Portfolio — Python Desktop Version
+# Requirements for running app.py
+#
+# The application uses Python's standard library only (tkinter, webbrowser,
+# threading, os, sys, time) — no third-party packages required to run.
+#
+# ──────────────────────────────────────────────────────────────────────────────
+# TO BUILD A WINDOWS EXE (run on the target Windows machine):
+# ──────────────────────────────────────────────────────────────────────────────
+#   1. Install Python 3.9+ from https://www.python.org
+#   2. Install PyInstaller:
+#          pip install pyinstaller
+#   3. Run the build:
+#          pyinstaller --onefile --windowed ^
+#              --name=RajvardhanPortfolio ^
+#              app.py
+#   4. Find the EXE in the dist/ folder.
+#
+# ──────────────────────────────────────────────────────────────────────────────
+# TO BUILD A MACOS APP BUNDLE:
+# ──────────────────────────────────────────────────────────────────────────────
+#   pyinstaller --onefile --windowed \
+#       --name=RajvardhanPortfolio \
+#       app.py
+#
+# ──────────────────────────────────────────────────────────────────────────────
+# PACKAGING DEPS (only needed to build the EXE, not to run app.py):
+# ──────────────────────────────────────────────────────────────────────────────
+pyinstaller>=6.0.0

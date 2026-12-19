@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Rajvardhan Singh — Full Stack &amp; AI/ML Engineer</title>
+  <meta name="description" content="Rajvardhan Singh is a Full Stack and AI/ML Developer specializing in Python, Flask, JavaScript, and applied machine learning products." />
+  <meta name="author" content="Rajvardhan Singh" />
+  <meta name="keywords" content="Rajvardhan Singh, Full Stack Developer, Python Developer, Flask, AI Machine Learning, Software Engineer, Portfolio" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#09090B" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rajvardhan Singh — Full Stack &amp; AI/ML Engineer" />
+  <meta property="og:description" content="Building reliable full-stack software and applied AI products with clean user experiences." />
+  <meta property="og:image" content="assets/images/og-cover.svg" />
+  <meta property="og:url" content="https://rajvardhan0105.github.io/My-Portfolio/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rajvardhan Singh — Full Stack &amp; AI/ML Engineer" />
+  <meta name="twitter:description" content="Building reliable full-stack software and applied AI products with clean user experiences." />
+  <meta name="twitter:image" content="assets/images/og-cover.svg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rs-portfolio-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#FAFAFA' : '#09090B');
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Self-hosted Fonts (Space Grotesk, Inter, JetBrains Mono) -->
+  <link rel="stylesheet" href="assets/vendor/fonts/fonts.css" />
+
+  <!-- Self-hosted Font Awesome 6 Free -->
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+  </div>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Rajvardhan Singh — Home">
+        <span class="brand-mark">RS</span>
+        <span class="brand-name">Rajvardhan Singh</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" data-nav>About</a>
+        <a href="#skills" class="nav-link" data-nav>Skills</a>
+        <a href="#projects" class="nav-link" data-nav>Projects</a>
+        <a href="#experience" class="nav-link" data-nav>Journey</a>
+        <a href="#resume" class="nav-link" data-nav>Resume</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+          <i class="fa-solid fa-moon theme-icon theme-icon--moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun theme-icon theme-icon--sun" aria-hidden="true"></i>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">
+          <span>Get in Touch</span>
+        </a>
+
+        <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile navigation drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" data-nav-mobile><span class="mono-idx">01</span>About</a>
+        <a href="#skills" data-nav-mobile><span class="mono-idx">02</span>Skills</a>
+        <a href="#projects" data-nav-mobile><span class="mono-idx">03</span>Projects</a>
+        <a href="#experience" data-nav-mobile><span class="mono-idx">04</span>Journey</a>
+        <a href="#resume" data-nav-mobile><span class="mono-idx">05</span>Resume</a>
+        <a href="#contact" data-nav-mobile><span class="mono-idx">06</span>Contact</a>
+      </nav>
+      <div class="mobile-footer">
+        <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="btn btn-secondary btn-block">
+          <i class="fa-solid fa-download" aria-hidden="true"></i>
+          <span>Download Resume</span>
+        </a>
+        <div class="mobile-socials">
+          <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/rajvardhan-tech" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:rajvardhanrajput965@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-spotlight"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Full-Stack &amp; AI/ML Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building full-stack software &amp; <span class="text-accent">applied AI</span> products.
+          </h1>
+
+          <p class="hero-description">
+            I'm <strong>Rajvardhan Singh</strong>, a developer based in India crafting scalable
+            Python &amp; Flask backends, intelligent ML workflows, and fast, thoughtful web
+            interfaces from architecture to launch.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Selected Work</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="btn btn-secondary">
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-links">
+            <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="quiet-link">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <span class="link-sep" aria-hidden="true"></span>
+            <a href="https://www.linkedin.com/in/rajvardhan-tech" target="_blank" rel="noopener noreferrer" class="quiet-link">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <span class="link-sep" aria-hidden="true"></span>
+            <a href="mailto:rajvardhanrajput965@gmail.com" class="quiet-link">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <span>rajvardhanrajput965@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Engineering Profile Card -->
+        <aside class="hero-panel" aria-label="Developer profile preview">
+          <div class="ide-window">
+            <div class="ide-topbar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="ide-tabs" role="tablist" aria-label="Profile files">
+                <button type="button" class="ide-tab active" role="tab" aria-selected="true" aria-controls="panel-profile" id="tab-profile" data-ide-tab="profile">profile.py</button>
+                <button type="button" class="ide-tab" role="tab" aria-selected="false" aria-controls="panel-stack" id="tab-stack" data-ide-tab="stack">stack.json</button>
+                <button type="button" class="ide-tab" role="tab" aria-selected="false" aria-controls="panel-focus" id="tab-focus" data-ide-tab="focus">focus.md</button>
+              </div>
+            </div>
+
+            <div class="ide-body">
+              <div class="ide-panel active" role="tabpanel" id="panel-profile" aria-labelledby="tab-profile" data-ide-panel="profile">
+                <pre><code><span class="ln">01</span><span class="tok-kw">class</span> <span class="tok-cls">Developer</span>:
+<span class="ln">02</span>    name     = <span class="tok-str">"Rajvardhan Singh"</span>
+<span class="ln">03</span>    location = <span class="tok-str">"India (IST · UTC+5:30)"</span>
+<span class="ln">04</span>    role     = <span class="tok-str">"Full Stack &amp; AI/ML Developer"</span>
+<span class="ln">05</span>
+<span class="ln">06</span>    core_stack = [
+<span class="ln">07</span>        <span class="tok-str">"Python"</span>, <span class="tok-str">"Flask"</span>, <span class="tok-str">"JavaScript"</span>,
+<span class="ln">08</span>        <span class="tok-str">"SQL"</span>, <span class="tok-str">"Tailwind CSS"</span>, <span class="tok-str">"AI / ML"</span>,
+<span class="ln">09</span>    ]
+<span class="ln">10</span>
+<span class="ln">11</span>    flagship = {
+<span class="ln">12</span>        <span class="tok-str">"platform"</span>: <span class="tok-str">"VeloxAI"</span>,
+<span class="ln">13</span>        <span class="tok-str">"frontend"</span>: <span class="tok-str">"EchoMusic"</span>,
+<span class="ln">14</span>    }
+<span class="ln">15</span>
+<span class="ln">16</span>    <span class="tok-kw">def</span> <span class="tok-fn">principle</span>(<span class="tok-arg">self</span>):
+<span class="ln">17</span>        <span class="tok-kw">return</span> <span class="tok-str">"Clean code. Thoughtful UX."</span></code></pre>
+              </div>
+
+              <div class="ide-panel" role="tabpanel" id="panel-stack" aria-labelledby="tab-stack" data-ide-panel="stack" hidden>
+                <pre><code><span class="ln">01</span>{
+<span class="ln">02</span>  <span class="tok-key">"frontend"</span>: [<span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>, <span class="tok-str">"ES6+"</span>, <span class="tok-str">"Tailwind"</span>],
+<span class="ln">03</span>  <span class="tok-key">"backend"</span>:  [<span class="tok-str">"Python"</span>, <span class="tok-str">"Flask"</span>, <span class="tok-str">"REST APIs"</span>],
+<span class="ln">04</span>  <span class="tok-key">"data_ai"</span>:  [
+<span class="ln">05</span>    <span class="tok-str">"Scikit-Learn"</span>,
+<span class="ln">06</span>    <span class="tok-str">"TensorFlow"</span>,
+<span class="ln">07</span>    <span class="tok-str">"OpenCV"</span>,
+<span class="ln">08</span>    <span class="tok-str">"Pandas &amp; NumPy"</span>
+<span class="ln">09</span>  ],
+<span class="ln">10</span>  <span class="tok-key">"database"</span>: [<span class="tok-str">"SQL"</span>],
+<span class="ln">11</span>  <span class="tok-key">"tooling"</span>:  [<span class="tok-str">"Git"</span>, <span class="tok-str">"GitHub"</span>, <span class="tok-str">"PyInstaller"</span>]
+<span class="ln">12</span>}</code></pre>
+              </div>
+
+              <div class="ide-panel" role="tabpanel" id="panel-focus" aria-labelledby="tab-focus" data-ide-panel="focus" hidden>
+                <pre><code><span class="ln">01</span><span class="tok-cls"># Currently Building</span>
+<span class="ln">02</span>
+<span class="ln">03</span><span class="tok-kw">-</span> Modular Flask backends with secure auth
+<span class="ln">04</span>  and production-ready architecture.
+<span class="ln">05</span>
+<span class="ln">06</span><span class="tok-kw">-</span> Applied AI workflows: chat assistants,
+<span class="ln">07</span>  OCR, and document analysis pipelines.
+<span class="ln">08</span>
+<span class="ln">09</span><span class="tok-kw">-</span> Responsive, accessible interfaces with
+<span class="ln">10</span>  disciplined typography and motion.
+<span class="ln">11</span>
+<span class="ln">12</span><span class="tok-com">// Available for internships, freelance,</span>
+<span class="ln">13</span><span class="tok-com">// and full-time software roles.</span></code></pre>
+              </div>
+            </div>
+
+            <div class="ide-statusbar">
+              <span><i class="fa-solid fa-code-branch" aria-hidden="true"></i> main</span>
+              <span>Python · Flask · JS · AI/ML</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ METRICS STRIP ============ -->
+    <section class="metrics-strip" aria-label="Key highlights">
+      <div class="container metrics-grid">
+        <div class="metric">
+          <span class="metric-value" data-count="15" data-suffix="+">15+</span>
+          <span class="metric-label">Projects Built</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value" data-count="12" data-suffix="+">12+</span>
+          <span class="metric-label">Core Technologies</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value" data-count="1200" data-suffix="+">1,200+</span>
+          <span class="metric-label">Coding Hours</span>
+        </div>
+        <div class="metric">
+          <span class="metric-value">2022–Now</span>
+          <span class="metric-label">Engineering &amp; CS Focus</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT (BENTO GRID) ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow"><span class="mono-idx">01</span> About</p>
+          <h2 class="section-title">Engineering rigor, paired with product craft.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card bento-card bento-main reveal">
+            <h3 class="card-heading">Background</h3>
+            <p>
+              I'm Rajvardhan Singh, a full-stack developer based in India building software at the
+              intersection of clean backend engineering and applied machine learning. My work spans
+              from responsive, pixel-accurate frontends to Flask-powered APIs and the AI systems
+              that run behind them.
+            </p>
+            <p>
+              I evaluate every build on two standards: whether the architecture is modular enough to
+              scale and maintain, and whether the end product feels fast, intuitive, and genuinely
+              pleasant to use.
+            </p>
+
+            <dl class="meta-list">
+              <div>
+                <dt>Location</dt>
+                <dd>India (IST)</dd>
+              </div>
+              <div>
+                <dt>Specialization</dt>
+                <dd>Full Stack &amp; AI/ML</dd>
+              </div>
+              <div>
+                <dt>Primary Stack</dt>
+                <dd>Python · Flask · JS</dd>
+              </div>
+              <div>
+                <dt>Availability</dt>
+                <dd class="text-success">Open to roles &amp; projects</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="card bento-card reveal">
+            <div class="card-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+            <h3 class="card-heading">Education</h3>
+            <p class="bento-strong">Computer Science &amp; Engineering</p>
+            <p class="bento-meta">2022 — Present · India</p>
+            <p class="card-text">
+              Strong foundation in data structures, algorithms, relational databases, software
+              engineering principles, and applied machine learning.
+            </p>
+          </article>
+
+          <article class="card bento-card bento-pillars reveal">
+            <div class="card-icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
+            <h3 class="card-heading">How I Work</h3>
+            <ul class="pillar-list">
+              <li>
+                <strong>Clean Architecture</strong>
+                <span>Modular codebases designed for clarity, security, and maintainability.</span>
+              </li>
+              <li>
+                <strong>Applied Intelligence</strong>
+                <span>Practical ML and AI integrations that solve concrete user problems.</span>
+              </li>
+              <li>
+                <strong>Interface Discipline</strong>
+                <span>Accessible layouts, sharp hierarchy, and purposeful micro-interactions.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card bento-card reveal">
+            <div class="card-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></div>
+            <h3 class="card-heading">Experience</h3>
+            <p class="bento-strong">Independent Full Stack &amp; AI/ML Developer</p>
+            <p class="bento-meta">2023 — Present</p>
+            <p class="card-text">
+              End-to-end ownership of web and AI projects — requirements, data flow, backend APIs,
+              frontend interfaces, and deployment.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS MATRIX ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow"><span class="mono-idx">02</span> Technical Stack</p>
+          <h2 class="section-title">Tools I use to ship complete products.</h2>
+          <p class="section-subtitle">
+            Organized across interface, backend systems, machine learning, and delivery tooling —
+            focused on real production capabilities rather than arbitrary percentages.
+          </p>
+        </div>
+
+        <div class="skills-matrix">
+          <article class="card skill-group reveal">
+            <div class="skill-group-head">
+              <div class="card-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+              <div>
+                <h3>Frontend &amp; UI</h3>
+                <p>Responsive, accessible interfaces</p>
+              </div>
+            </div>
+            <ul class="chip-list">
+              <li><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</li>
+              <li><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</li>
+              <li><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript (ES6+)</li>
+              <li><i class="fa-solid fa-wind" aria-hidden="true"></i>Tailwind CSS</li>
+              <li><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>Responsive Design</li>
+            </ul>
+          </article>
+
+          <article class="card skill-group reveal">
+            <div class="skill-group-head">
+              <div class="card-icon"><i class="fa-solid fa-server" aria-hidden="true"></i></div>
+              <div>
+                <h3>Backend &amp; Systems</h3>
+                <p>APIs, auth, and data persistence</p>
+              </div>
+            </div>
+            <ul class="chip-list">
+              <li><i class="fa-brands fa-python" aria-hidden="true"></i>Python</li>
+              <li><i class="fa-solid fa-flask" aria-hidden="true"></i>Flask</li>
+              <li><i class="fa-solid fa-plug" aria-hidden="true"></i>REST APIs</li>
+              <li><i class="fa-solid fa-database" aria-hidden="true"></i>SQL</li>
+              <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>Auth &amp; Sessions</li>
+            </ul>
+          </article>
+
+          <article class="card skill-group reveal">
+            <div class="skill-group-head">
+              <div class="card-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></div>
+              <div>
+                <h3>AI &amp; Machine Learning</h3>
+                <p>Modeling, vision, and document AI</p>
+              </div>
+            </div>
+            <ul class="chip-list">
+              <li><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>Scikit-Learn</li>
+              <li><i class="fa-solid fa-microchip" aria-hidden="true"></i>TensorFlow</li>
+              <li><i class="fa-solid fa-eye" aria-hidden="true"></i>OpenCV</li>
+              <li><i class="fa-solid fa-table" aria-hidden="true"></i>Pandas &amp; NumPy</li>
+              <li><i class="fa-solid fa-file-lines" aria-hidden="true"></i>OCR &amp; PDF Analysis</li>
+            </ul>
+          </article>
+
+          <article class="card skill-group reveal">
+            <div class="skill-group-head">
+              <div class="card-icon"><i class="fa-solid fa-terminal" aria-hidden="true"></i></div>
+              <div>
+                <h3>Workflow &amp; Deployment</h3>
+                <p>Version control and packaging</p>
+              </div>
+            </div>
+            <ul class="chip-list">
+              <li><i class="fa-brands fa-git-alt" aria-hidden="true"></i>Git</li>
+              <li><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</li>
+              <li><i class="fa-solid fa-code-commit" aria-hidden="true"></i>VS Code</li>
+              <li><i class="fa-solid fa-box-archive" aria-hidden="true"></i>PyInstaller</li>
+              <li><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>Render / GH Pages</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <p class="section-eyebrow"><span class="mono-idx">03</span> Selected Work</p>
+            <h2 class="section-title">Featured projects &amp; engineering builds.</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full Stack &amp; AI</button>
+            <button type="button" class="filter-btn" data-filter="frontend">Frontend</button>
+            <button type="button" class="filter-btn" data-filter="ml">ML &amp; Vision</button>
+          </div>
+        </div>
+
+        <!-- Flagship Featured Case Studies -->
+        <div class="featured-projects">
+
+          <!-- Project 1: VeloxAI -->
+          <article class="card project-featured reveal" data-category="fullstack">
+            <div class="project-preview preview-velox" aria-hidden="true">
+              <div class="preview-chrome">
+                <div class="window-dots"><span></span><span></span><span></span></div>
+                <div class="preview-url">veloxai.app / workspace</div>
+              </div>
+              <div class="velox-ui">
+                <div class="velox-sidebar">
+                  <div class="velox-logo"><i class="fa-solid fa-bolt"></i> VeloxAI</div>
+                  <div class="velox-nav-item active"><i class="fa-solid fa-message"></i> AI Chat</div>
+                  <div class="velox-nav-item"><i class="fa-solid fa-file-lines"></i> PDF Analysis</div>
+                  <div class="velox-nav-item"><i class="fa-solid fa-expand"></i> OCR Engine</div>
+                  <div class="velox-nav-item"><i class="fa-solid fa-database"></i> Records</div>
+                </div>
+                <div class="velox-main">
+                  <div class="velox-msg velox-msg--user">Summarize key findings from Q4_report.pdf</div>
+                  <div class="velox-msg velox-msg--ai">
+                    <span class="velox-ai-badge"><i class="fa-solid fa-brain"></i> Assistant</span>
+                    <div class="velox-skel-lines">
+                      <span style="width: 92%"></span>
+                      <span style="width: 78%"></span>
+                      <span style="width: 60%"></span>
+                    </div>
+                  </div>
+                  <div class="velox-input-bar">
+                    <span>Ask about documents, code, or data…</span>
+                    <span class="velox-send"><i class="fa-solid fa-arrow-up"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-meta-top">
+                <span class="badge badge-accent">Full Stack &amp; AI</span>
+                <span class="project-year">2024 — Present</span>
+              </div>
+              <h3 class="project-title">VeloxAI</h3>
+              <p class="project-subtitle">AI-Powered Productivity Platform</p>
+              <p class="project-summary">
+                A modular full-stack platform uniting secure authentication, conversational AI,
+                OCR, PDF analysis, and structured database management behind a clean responsive workspace.
+              </p>
+
+              <ul class="project-points">
+                <li>Secure user authentication, session management, and protected file handling</li>
+                <li>Integrated AI chat assistant with OCR and PDF document analysis workflows</li>
+                <li>Admin controls, user management, and deployment-ready Flask architecture</li>
+              </ul>
+
+              <div class="project-tags">
+                <span>Python</span><span>Flask</span><span>JavaScript</span><span>SQL</span><span>AI / ML</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-modal="veloxai">
+                  <span>Case Study</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: EchoMusic -->
+          <article class="card project-featured reverse reveal" data-category="frontend">
+            <div class="project-preview preview-echo" aria-hidden="true">
+              <div class="preview-chrome">
+                <div class="window-dots"><span></span><span></span><span></span></div>
+                <div class="preview-url">rajvardhan0105.github.io/EchoMusic</div>
+              </div>
+              <div class="echo-ui">
+                <div class="echo-top">
+                  <div class="echo-art">
+                    <i class="fa-solid fa-music"></i>
+                  </div>
+                  <div class="echo-info">
+                    <span class="echo-label">Featured Playlist</span>
+                    <strong>Midnight Focus</strong>
+                    <div class="echo-tracks">
+                      <div><span class="track-idx">01</span><span>Neon Drift</span><span class="track-dur">3:42</span></div>
+                      <div class="active"><span class="track-idx"><i class="fa-solid fa-volume-high"></i></span><span>Afterglow</span><span class="track-dur">4:08</span></div>
+                      <div><span class="track-idx">03</span><span>Quiet Hours</span><span class="track-dur">2:55</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="echo-bar">
+                  <div class="echo-eq">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="echo-progress"><div></div></div>
+                  <div class="echo-controls">
+                    <i class="fa-solid fa-backward-step"></i>
+                    <span class="echo-play"><i class="fa-solid fa-pause"></i></span>
+                    <i class="fa-solid fa-forward-step"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-meta-top">
+                <span class="badge">Frontend UI</span>
+                <span class="project-year">2023 — 2024</span>
+              </div>
+              <h3 class="project-title">EchoMusic</h3>
+              <p class="project-subtitle">Spotify-Inspired Music Streaming Interface</p>
+              <p class="project-summary">
+                A dynamic, responsive music streaming web interface featuring playlist browsing,
+                custom playback controls, and smooth layout adaptation across desktop and mobile.
+              </p>
+
+              <ul class="project-points">
+                <li>Responsive CSS Grid &amp; Flexbox layout modeled on modern streaming UX</li>
+                <li>Interactive audio player with custom progress scrubbing and volume controls</li>
+                <li>Zero-framework vanilla JavaScript architecture for fast page load</li>
+              </ul>
+
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://rajvardhan0105.github.io/EchoMusic/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live Demo</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-modal="echomusic">
+                  <span>Case Study</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Secondary Applied ML & Vision Builds -->
+        <div class="secondary-header reveal">
+          <h3>Applied ML &amp; Computer Vision Builds</h3>
+          <p>Focused machine learning and Python tooling projects exploring regression, analytics, and computer vision.</p>
+        </div>
+
+        <div class="mini-projects-grid">
+          <article class="card mini-project reveal" data-category="ml">
+            <div class="mini-project-top">
+              <div class="card-icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></div>
+              <span class="badge">ML Regression</span>
+            </div>
+            <h4>Diamond Price Prediction</h4>
+            <p>Predictive modeling pipeline estimating diamond prices from carat, cut, color, clarity, and physical dimensions.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Scikit-Learn</span><span>Pandas</span>
+            </div>
+          </article>
+
+          <article class="card mini-project reveal" data-category="ml">
+            <div class="mini-project-top">
+              <div class="card-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+              <span class="badge">Data Analytics</span>
+            </div>
+            <h4>Student Performance Prediction</h4>
+            <p>Supervised learning workflow analyzing academic factors and study metrics to forecast student outcome scores.</p>
+            <div class="project-tags">
+              <span>Python</span><span>NumPy</span><span>ML</span>
+            </div>
+          </article>
+
+          <article class="card mini-project reveal" data-category="ml">
+            <div class="mini-project-top">
+              <div class="card-icon"><i class="fa-solid fa-image" aria-hidden="true"></i></div>
+              <span class="badge">Computer Vision</span>
+            </div>
+            <h4>Image Annotation Tool</h4>
+            <p>Interactive utility for labeling and organizing visual datasets to streamline downstream computer vision training.</p>
+            <div class="project-tags">
+              <span>Python</span><span>OpenCV</span><span>CV</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-cta reveal">
+          <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>Explore GitHub Profile</span>
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY / TIMELINE ============ -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow"><span class="mono-idx">04</span> Journey</p>
+          <h2 class="section-title">Experience &amp; engineering progression.</h2>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2024 — Present</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="card timeline-card">
+              <div class="timeline-card-head">
+                <h3>AI-Powered Platform Development</h3>
+                <span class="badge badge-accent">Current Focus</span>
+              </div>
+              <p class="timeline-org">VeloxAI · Independent Project</p>
+              <p class="card-text">
+                Architected and built VeloxAI end to end — combining secure auth, AI chat,
+                OCR, PDF analysis, and modular Flask backend services designed for deployment.
+              </p>
+            </article>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2023 — 2024</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="card timeline-card">
+              <div class="timeline-card-head">
+                <h3>Frontend Craft &amp; Interactive UI</h3>
+              </div>
+              <p class="timeline-org">EchoMusic · Independent Project</p>
+              <p class="card-text">
+                Designed and engineered a Spotify-inspired streaming interface focused on
+                responsive layout systems, custom audio controls, and smooth browser performance.
+              </p>
+            </article>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2022 — 2023</div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="card timeline-card">
+              <div class="timeline-card-head">
+                <h3>Foundations in CS &amp; Machine Learning</h3>
+              </div>
+              <p class="timeline-org">Computer Science &amp; Engineering</p>
+              <p class="card-text">
+                Built core fundamentals across data structures, algorithms, relational databases,
+                Python programming, and applied machine learning workflows.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESUME ============ -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow"><span class="mono-idx">05</span> Resume</p>
+          <h2 class="section-title">One-page summary, ready to share.</h2>
+        </div>
+
+        <div class="card resume-sheet reveal">
+          <div class="resume-header">
+            <div>
+              <h3>Rajvardhan Singh</h3>
+              <p>Full Stack Developer · Python Developer · AI &amp; Machine Learning Enthusiast</p>
+            </div>
+            <div class="resume-actions">
+              <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+                <span>Preview PDF</span>
+              </a>
+              <a href="assets/resume/Rajvardhan_Singh_Resume.pdf" download="Rajvardhan_Singh_Resume.pdf" class="btn btn-primary btn-sm">
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                <span>Download PDF</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="resume-grid">
+            <div class="resume-col">
+              <h4>Summary</h4>
+              <p>
+                Full-stack developer specializing in Python, Flask, and AI/ML-driven applications,
+                paired with a strong eye for interface design. Experienced across the full product
+                lifecycle — from data and backend architecture to polished, responsive frontends.
+              </p>
+
+              <h4>Core Skills</h4>
+              <div class="project-tags">
+                <span>Python</span><span>Flask</span><span>JavaScript</span><span>HTML5</span>
+                <span>CSS3</span><span>Tailwind CSS</span><span>REST APIs</span><span>SQL</span>
+                <span>Scikit-Learn</span><span>TensorFlow</span><span>OpenCV</span><span>Git</span>
+              </div>
+            </div>
+
+            <div class="resume-col">
+              <h4>Selected Projects</h4>
+              <ul class="resume-list">
+                <li><strong>VeloxAI</strong> — AI productivity platform with auth, AI chat, OCR, PDF analysis, and modular Flask backend.</li>
+                <li><strong>EchoMusic</strong> — Responsive Spotify-inspired music streaming UI with custom playback controls.</li>
+                <li><strong>ML Builds</strong> — Diamond Price Prediction, Student Performance Prediction, and Image Annotation Tool.</li>
+              </ul>
+
+              <h4>Education &amp; Experience</h4>
+              <ul class="resume-list">
+                <li><strong>Computer Science &amp; Engineering</strong> · 2022 — Present</li>
+                <li><strong>Independent Full Stack &amp; AI/ML Developer</strong> · 2023 — Present</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow"><span class="mono-idx">06</span> Contact</p>
+          <h2 class="section-title">Let's build something meaningful.</h2>
+          <p class="section-subtitle">
+            Open to software engineering internships, full-stack &amp; AI/ML roles, and select freelance collaborations.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-channels reveal">
+            <div class="card channel-card">
+              <div class="channel-info">
+                <span class="channel-label">Email</span>
+                <a href="mailto:rajvardhanrajput965@gmail.com" class="channel-value">rajvardhanrajput965@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="rajvardhanrajput965@gmail.com" aria-label="Copy email address">
+                <i class="fa-solid fa-copy" aria-hidden="true"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <div class="card channel-card">
+              <div class="channel-info">
+                <span class="channel-label">Phone</span>
+                <a href="tel:+919068281460" class="channel-value">+91 90682 81460</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+91 90682 81460" aria-label="Copy phone number">
+                <i class="fa-solid fa-copy" aria-hidden="true"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="card channel-card channel-link">
+              <div class="channel-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">GitHub</span>
+                <span class="channel-value">github.com/rajvardhan0105</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square channel-ext" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/rajvardhan-tech" target="_blank" rel="noopener noreferrer" class="card channel-card channel-link">
+              <div class="channel-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">LinkedIn</span>
+                <span class="channel-value">linkedin.com/in/rajvardhan-tech</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square channel-ext" aria-hidden="true"></i>
+            </a>
+
+            <p class="timezone-note">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              Based in India · IST (UTC+5:30)
+            </p>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" name="name" placeholder="Your name" required autocomplete="name" />
+                <span class="form-error" id="error-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email</label>
+                <input type="email" id="form-email" name="email" placeholder="you@company.com" required autocomplete="email" />
+                <span class="form-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" name="subject" placeholder="Role opportunity or project inquiry" required />
+              <span class="form-error" id="error-subject"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" rows="5" placeholder="Share a bit about what you're building or looking for..." required></textarea>
+              <span class="form-error" id="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+              <span class="form-submit-label">Send Message</span>
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            </button>
+
+            <p class="form-hint">Direct messages open your default email app if no form backend is configured.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="#home" class="brand">
+          <span class="brand-mark">RS</span>
+          <span class="brand-name">Rajvardhan Singh</span>
+        </a>
+        <p>Full Stack &amp; AI/ML Developer · Building thoughtful software from India.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://github.com/rajvardhan0105" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/rajvardhan-tech" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:rajvardhanrajput965@gmail.com" class="icon-btn" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year">2026</span> Rajvardhan Singh. All rights reserved.</p>
+      <p>Crafted with HTML, CSS &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- ============ CASE STUDY MODAL ============ -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-accent" id="modal-badge">Project</span>
+          <h3 id="modal-title">Project Title</h3>
+          <p id="modal-subtitle">Subtitle</p>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close case study">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Overview</h4>
+          <p id="modal-overview"></p>
+        </div>
+        <div class="modal-section">
+          <h4>Key Engineering Highlights</h4>
+          <ul class="project-points" id="modal-highlights"></ul>
+        </div>
+        <div class="modal-section">
+          <h4>Architecture &amp; Stack</h4>
+          <div class="project-tags" id="modal-tech"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
