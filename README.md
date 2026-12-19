@@ -2,9 +2,9 @@
 
 # Rajvardhan Singh
 
-### Full Stack &amp; AI/ML Developer
+### B.Tech CSE Undergraduate · Python, Full Stack &amp; Applied AI/ML
 
-Building reliable full-stack software, Python/Flask backends, and applied machine learning products with clean user experiences.
+I.K. Gujral Punjab Technical University (IKGPTU, 2024–2028) · Former AI &amp; ML Python Intern at NIELIT Ropar
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-rajvardhan0105.github.io-4F46E5?style=flat-square&logo=githubpages&logoColor=white)](https://rajvardhan0105.github.io/My-Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-rajvardhan0105-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/rajvardhan0105)
@@ -14,56 +14,35 @@ Building reliable full-stack software, Python/Flask backends, and applied machin
 
 ---
 
-## Overview
+## Featured Experience &amp; Projects
 
-A fast, zero-framework developer portfolio focused on typography, layout clarity, accessibility, and honest engineering presentation.
-
-### Key Features
-
-- **Minimal Obsidian Dark & Crisp Light Themes** with automatic system preference detection and persistent toggle (no flash of unstyled theme).
-- **Interactive Hero IDE Profile Card** with keyboard-accessible tabs (`profile.py`, `stack.json`, `focus.md`).
-- **Category-Filtered Project Showcase** featuring custom SaaS UI previews for **VeloxAI** and **EchoMusic**, plus interactive case study modals.
-- **Applied ML & Vision Builds** highlighting regression, analytics, and computer vision work.
-- **Bento About Grid & Grouped Stack Matrix** organized by domain rather than arbitrary percentage bars.
-- **Editorial Journey Timeline** with scroll-linked progress indicator.
-- **Direct Resume Preview & Download** backed by a reproducible ReportLab PDF generator (`generate_resume.py`).
-- **One-Click Copy Contact Channels** with toast confirmation and validated contact form.
-- **100% Self-Hosted Fonts & Icons** (Space Grotesk, Inter, JetBrains Mono, Font Awesome Free) — zero external CDN dependencies.
-- **Desktop Companion App** included under `python_version/`.
-
----
-
-## Featured Projects
-
-| Project | Category | Highlights | Links |
+| Project / Role | Category | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **VeloxAI** | Full Stack & AI | Modular Flask productivity platform with auth, AI chat, OCR, PDF analysis, and DB management | [GitHub](https://github.com/rajvardhan0105) |
+| **VisionAI** *(NIELIT Ropar, June 2026)* | AI &amp; Computer Vision | Assistive vision system combining Florence-2, RapidOCR (PP-OCRv4 ONNX), OpenCV enhancement, Edge-TTS/SAPI5, HUD corridors &amp; pytest | [GitHub](https://github.com/rajvardhan0105/VisionAI) |
+| **AgriInsight Analytics** *(Nov 2026)* | Data &amp; ML Platform | 10-page Streamlit platform with normalized MySQL/SQLite schema, explicit NULL preservation, Argon2 RBAC, forecasting &amp; ReportLab/OpenPyXL exports | [GitHub](https://github.com/rajvardhan0105) |
+| **CityCare** | Full Stack Civic App | React 18, TypeScript, Vite, Tailwind &amp; Firebase civic issue portal with Leaflet geo-tagging, SLA tracking, Zod validation &amp; Vitest | [GitHub](https://github.com/rajvardhan0105) |
 | **EchoMusic** | Frontend UI | Responsive Spotify-inspired music streaming UI with custom playback controls | [Live Demo](https://rajvardhan0105.github.io/EchoMusic/) |
-| **ML & Vision Builds** | Python & ML | Diamond Price Prediction, Student Performance Prediction, Image Annotation Tool | [GitHub](https://github.com/rajvardhan0105) |
 
 ---
 
-## Project Structure
+## Technical Stack
 
-```text
-My-Portfolio/
-├── index.html                  # Semantic HTML structure & Open Graph metadata
-├── style.css                   # Design tokens, dark/light themes, responsive layouts
-├── script.js                   # Tabs, filters, case study modal, copy actions, validation
-├── generate_resume.py          # ReportLab script to rebuild the downloadable PDF resume
-├── assets/
-│   ├── icons/favicon.svg       # Custom brand favicon
-│   ├── images/og-cover.svg     # Social preview card (1200×630)
-│   ├── resume/
-│   │   └── Rajvardhan_Singh_Resume.pdf
-│   └── vendor/                 # Self-hosted webfonts & Font Awesome Free
-├── python_version/             # Tkinter desktop portfolio companion app
-│   ├── app.py
-│   ├── requirements.txt
-│   └── RajvardhanPortfolio.spec
-├── .gitignore
-└── README.md
-```
+- **Languages:** Python, TypeScript, JavaScript, SQL, HTML5, CSS3
+- **Web &amp; UI:** React, Flask, Streamlit, Gradio, Tailwind CSS, Leaflet, Recharts
+- **Data &amp; AI/ML:** NumPy, Pandas, Scikit-learn, OpenAI / Gemini API, OpenCV, Florence-2, RapidOCR
+- **Databases &amp; Cloud:** MySQL, SQLite, Firebase (Auth, Firestore, Storage, Cloud Functions), REST APIs
+- **Testing &amp; Deployment:** Pytest, Vitest, Git, GitHub, Render, Vercel
+
+---
+
+## Key Features
+
+- Minimal obsidian dark &amp; crisp light themes with zero-flash theme persistence.
+- Interactive IDE profile card (`profile.py`, `stack.json`, `focus.md` tabs).
+- Category-filtered showcase (`AI & Vision`, `Data & ML`, `Full Stack`) with custom UI previews and accessible case study modals.
+- Reproducible 1-page PDF resume generator (`generate_resume.py`) with clickable links.
+- 100% self-hosted fonts and Font Awesome 6 Free icons.
+- Companion Tkinter desktop app under `python_version/`.
 
 ---
 
@@ -75,9 +54,7 @@ cd My-Portfolio
 python -m http.server 8080
 ```
 
-Open `http://localhost:8080` in your browser.
-
-To regenerate the resume PDF:
+Rebuild the 1-page PDF resume:
 
 ```bash
 python generate_resume.py
@@ -87,6 +64,7 @@ python generate_resume.py
 
 ## Contact
 
+- **Location:** Jalandhar, Punjab, India (IST)
 - **Email:** [rajvardhanrajput965@gmail.com](mailto:rajvardhanrajput965@gmail.com)
 - **Phone:** +91 90682 81460
 - **GitHub:** [github.com/rajvardhan0105](https://github.com/rajvardhan0105)

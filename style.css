@@ -1074,6 +1074,196 @@ html[data-theme="light"] .theme-icon--moon { opacity: 0; transform: rotate(45deg
   white-space: nowrap;
 }
 
+/* Compact Project Miniature UIs (VisionAI, AgriInsight, CityCare) */
+.mini-ui {
+  background: var(--code-bg);
+  border: 1px solid var(--border-strong);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  min-height: 228px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.vision-hud {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.55rem;
+  flex: 1;
+}
+.vision-corridor {
+  border-radius: 10px;
+  border: 1px dashed var(--border-strong);
+  background: var(--surface);
+  padding: 0.75rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  text-align: center;
+}
+.vision-corridor span {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+}
+.vision-corridor strong {
+  font-size: 0.74rem;
+  color: var(--success-text);
+}
+.vision-corridor.alert {
+  border-style: solid;
+  border-color: var(--border-accent);
+  background: var(--accent-soft);
+}
+.vision-corridor.alert strong { color: var(--accent); }
+
+.vision-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--text-secondary);
+}
+.vision-ocr i, .vision-tts i { color: var(--accent); margin-right: 0.3rem; }
+.vision-tts { color: var(--success-text); }
+.vision-tts i { color: var(--success); }
+
+.vision-status-row, .city-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.vision-status-row span, .city-footer span {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  padding: 0.22rem 0.5rem;
+  border-radius: 5px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.agri-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.55rem;
+}
+.agri-kpis > div {
+  padding: 0.55rem 0.65rem;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+}
+.agri-kpis span { font-family: var(--font-mono); font-size: 0.6rem; color: var(--text-muted); }
+.agri-kpis strong { font-family: var(--font-display); font-size: 0.88rem; color: var(--text); }
+
+.agri-chart {
+  flex: 1;
+  min-height: 92px;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.45rem;
+  padding: 0.7rem 0.75rem 0;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.agri-chart span {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  background: var(--border-strong);
+}
+.agri-chart span.hi {
+  background: var(--accent-solid);
+}
+
+.agri-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+.agri-footer i { color: var(--accent); margin-right: 0.25rem; }
+
+.city-map {
+  position: relative;
+  height: 92px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px),
+    var(--surface);
+  background-size: 20px 20px;
+  overflow: hidden;
+}
+.city-pin {
+  position: absolute;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+.city-pin.p1 { top: 24%; left: 22%; }
+.city-pin.p2 { top: 52%; left: 54%; color: var(--success); }
+.city-pin.p3 { top: 28%; right: 20%; color: #F59E0B; }
+.city-map-label {
+  position: absolute;
+  bottom: 6px;
+  right: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  background: var(--code-bg);
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+.city-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.city-feed > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0.65rem;
+  border-radius: 7px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.72rem;
+}
+.city-feed strong { font-family: var(--font-mono); font-size: 0.68rem; color: var(--text); }
+.city-feed span { font-family: var(--font-mono); font-size: 0.63rem; color: var(--accent); }
+.city-feed span.sla { color: #F59E0B; }
+.city-feed span.done { color: var(--success-text); }
+
+.mini-project-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
 /* VeloxAI Miniature Dashboard UI */
 .velox-ui {
   display: grid;

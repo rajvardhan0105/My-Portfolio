@@ -8,39 +8,54 @@
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const CASE_STUDIES = {
-  veloxai: {
-    badge: 'Full Stack & AI',
-    title: 'VeloxAI',
-    subtitle: 'AI-Powered Productivity Platform · 2024 — Present',
+  visionai: {
+    badge: 'NIELIT Ropar · AI & Vision',
+    title: 'VisionAI',
+    subtitle: 'Assistive Computer Vision & OCR System · June 2026',
     overview:
-      'VeloxAI brings conversational AI, OCR, PDF document analysis, and structured database management together inside a single secure workspace. It was engineered end to end with a modular Flask backend, protected file handling, and a clean responsive interface built for real-world deployment.',
+      'Built during summer training at the National Institute of Electronics & Information Technology (NIELIT), Ropar, VisionAI is a Python and Gradio assistive vision system combining Florence-2 and RapidOCR (PP-OCRv4 ONNX) for scene captioning, obstacle detection, and skewed-text OCR across images and live camera feeds.',
     highlights: [
-      'Designed secure user authentication, protected session management, and role-aware admin controls.',
-      'Integrated an AI chat assistant alongside OCR and PDF analysis workflows in a unified UI.',
-      'Structured the Flask application into clean, modular components with relational database integration.',
-      'Built safe file upload/handling pipelines and a deployment-ready configuration for cloud hosting.',
+      'Implemented an OpenCV preprocessing pipeline for blur and brightness assessment, adaptive gamma correction, and contrast enhancement.',
+      'Added frame-drift filtering to suppress redundant model inference on static camera scenes.',
+      'Integrated dual-mode voice synthesis (Microsoft Edge-TTS with offline Windows SAPI5 fallback), keyboard accessibility shortcuts, and visual HUD corridor overlays (Left, Center, Right).',
+      'Built an automated unit and integration test suite in pytest covering image quality enhancement, OCR reading-order sorting, spatial corridor logic, and session state management.',
     ],
-    tech: ['Python', 'Flask', 'HTML5', 'CSS3', 'JavaScript', 'SQL', 'AI / ML', 'OCR', 'PDF Analysis'],
+    tech: ['Python', 'Gradio', 'Florence-2', 'RapidOCR (ONNX)', 'OpenCV', 'Edge-TTS', 'SAPI5', 'Pytest'],
+    links: [
+      { label: 'View Repository', href: 'https://github.com/rajvardhan0105/VisionAI', primary: true, icon: 'fa-brands fa-github' },
+    ],
+  },
+  agriinsight: {
+    badge: 'Data & ML Platform',
+    title: 'AgriInsight Analytics',
+    subtitle: '10-Page Agriculture & Mandi Analytics Platform · November 2026',
+    overview:
+      'An academic and personal analytics platform unifying crop production, weather, soil health, and mandi market prices inside a normalized SQLite and MySQL database schema — designed around strict data integrity, RBAC security, and reproducible forecasting.',
+    highlights: [
+      'Implemented CSV and Excel ingestion with schema validation, unit standardization, and explicit NULL preservation so missing values are never silently converted to zeroes.',
+      'Added Argon2 password hashing with Admin, Analyst, and Viewer role-based access control.',
+      'Built chronological yield and price forecasting comparisons against baseline models plus downloadable PDF (ReportLab) and Excel (OpenPyXL) reports.',
+      'Wrote an automated pytest suite covering file validation, unit cleaning, KPI calculations, RBAC rules, and report exports.',
+    ],
+    tech: ['Python', 'Streamlit', 'MySQL', 'SQLite', 'Pandas', 'NumPy', 'Scikit-learn', 'Plotly', 'Argon2', 'Pytest'],
     links: [
       { label: 'View GitHub', href: 'https://github.com/rajvardhan0105', primary: true, icon: 'fa-brands fa-github' },
     ],
   },
-  echomusic: {
-    badge: 'Frontend UI',
-    title: 'EchoMusic',
-    subtitle: 'Spotify-Inspired Music Streaming Interface · 2023 — 2024',
+  citycare: {
+    badge: 'Full Stack Civic App',
+    title: 'CityCare',
+    subtitle: 'Smart City Issue Reporting & Management System',
     overview:
-      'EchoMusic is a responsive, zero-framework streaming interface modeled on modern desktop and mobile audio apps. It focuses on layout discipline, smooth interaction responsiveness, and custom playback controls built purely with HTML, CSS, and vanilla JavaScript.',
+      'A full-stack civic issue reporting platform built with React 18, TypeScript, Vite, Tailwind CSS, and Firebase (Auth, Firestore, Storage, Cloud Functions), offering dedicated portals for Citizens and Municipal Administrators.',
     highlights: [
-      'Architected a responsive multi-panel streaming layout using modern CSS Grid and Flexbox.',
-      'Built an interactive music player with custom play/pause, scrubbing, and playback controls.',
-      'Structured playlist browsing and dynamic track state updates without external frameworks.',
-      'Deployed live via GitHub Pages for fast, reliable static hosting across viewports.',
+      'Implemented geo-tagged complaint submission with interactive Leaflet maps, multi-image uploads, live status history timelines, and SLA countdown tracking.',
+      'Built interactive CSV and chart views using TanStack Table and Recharts.',
+      'Added role-based routing (citizen vs admin), Zod form validation, Firestore security rules, an offline demo workspace store, and automated Vitest unit/component tests.',
     ],
-    tech: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'Responsive Design', 'GitHub Pages'],
+    tech: ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'Leaflet', 'Recharts', 'Firebase', 'Zod', 'Vitest'],
     links: [
-      { label: 'Live Demo', href: 'https://rajvardhan0105.github.io/EchoMusic/', primary: true, icon: 'fa-solid fa-arrow-up-right-from-square' },
-      { label: 'GitHub', href: 'https://github.com/rajvardhan0105', primary: false, icon: 'fa-brands fa-github' },
+      { label: 'View GitHub', href: 'https://github.com/rajvardhan0105', primary: true, icon: 'fa-brands fa-github' },
     ],
   },
 };
@@ -300,16 +315,16 @@ function initProjectFilters() {
       const filter = btn.dataset.filter;
       buttons.forEach((b) => b.classList.toggle('active', b === btn));
 
-      let visibleMl = 0;
+      let visibleSecondary = 0;
       cards.forEach((card) => {
         const match = filter === 'all' || card.dataset.category === filter;
         card.classList.toggle('is-filtered-out', !match);
         if (match) card.classList.add('is-visible');
-        if (match && card.dataset.category === 'ml') visibleMl++;
+        if (match && card.classList.contains('mini-project')) visibleSecondary++;
       });
 
       if (secondaryHeader) {
-        secondaryHeader.classList.toggle('is-filtered-out', visibleMl === 0);
+        secondaryHeader.classList.toggle('is-filtered-out', visibleSecondary === 0);
       }
     });
   });
