@@ -82,7 +82,7 @@ DATA = {
                 "• Edge-TTS + offline Windows SAPI5 voice synthesis\n"
                 "• Verified with automated pytest unit & integration tests"
             ),
-            "url": "https://github.com/rajvardhan0105/VisionAI",
+            "url": "https://rajvardhan0105.github.io/VisionAI/",
         },
         {
             "name": "AgriInsight Analytics",

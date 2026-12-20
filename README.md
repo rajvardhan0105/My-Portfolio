@@ -18,10 +18,10 @@ I.K. Gujral Punjab Technical University (IKGPTU, 2024–2028) · Former AI &amp;
 
 | Project / Role | Category | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **VisionAI** *(NIELIT Ropar, June 2026)* | AI &amp; Computer Vision | Assistive vision system combining Florence-2, RapidOCR (PP-OCRv4 ONNX), OpenCV enhancement, Edge-TTS/SAPI5, HUD corridors &amp; pytest | [GitHub](https://github.com/rajvardhan0105/VisionAI) |
+| **VisionAI** *(NIELIT Ropar, June 2026)* | AI &amp; Computer Vision | Assistive vision system combining Florence-2, RapidOCR (PP-OCRv4 ONNX), OpenCV enhancement, Edge-TTS/SAPI5, HUD corridors &amp; pytest | [Live Site](https://rajvardhan0105.github.io/VisionAI/) · [GitHub](https://github.com/rajvardhan0105/VisionAI) |
 | **AgriInsight Analytics** *(Dec 2026)* | Data &amp; ML Platform | 10-page auto-seeding Streamlit + SQLite/MySQL platform with Punjab benchmark, weather anomalies, NPK adequacy, seasonal indices, forecasting (±1 RMSE), PDF/Excel exports, Docker &amp; 21 pytest checks | [Live Demo](https://rajvardhan0105.github.io/AgriInsight-Analytics/) · [GitHub](https://github.com/rajvardhan0105/AgriInsight-Analytics) |
 | **CityCare** *(Dec 2026)* | Full Stack Civic App | React 18, TypeScript, Vite, Tailwind &amp; Firebase civic portal with public live map/tracker, Leaflet geo-tagging, SLA overdue triage, Recharts analytics &amp; Vitest | [Live Demo](https://rajvardhan0105.github.io/CityCare/) · [GitHub](https://github.com/rajvardhan0105/CityCare) |
-| **EchoMusic** | Frontend UI | Responsive Spotify-inspired music streaming UI with custom playback controls | [Live Demo](https://rajvardhan0105.github.io/EchoMusic/) |
+| **EchoMusic** | Frontend UI | Client-side Web Audio music studio with 5-band EQ, 4 visualizers, IndexedDB uploads &amp; QR posters | [Live Demo](https://rajvardhan0105.github.io/EchoMusic/) · [GitHub](https://github.com/rajvardhan0105/EchoMusic) |
 
 ---
 

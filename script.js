@@ -22,7 +22,10 @@ const CASE_STUDIES = {
       'Automated pytest unit & integration test suite validating image enhancement, OCR reading-order sorting, spatial corridor logic, and session state.',
     ],
     tech: ['Python', 'Gradio', 'Florence-2', 'RapidOCR ONNX', 'OpenCV', 'Edge-TTS', 'SAPI5', 'Pytest'],
-    links: [{ label: 'View Repository', href: 'https://github.com/rajvardhan0105/VisionAI', primary: true }],
+    links: [
+      { label: 'Live Site', href: 'https://rajvardhan0105.github.io/VisionAI/', primary: true },
+      { label: 'View Repository', href: 'https://github.com/rajvardhan0105/VisionAI', primary: false },
+    ],
   },
   agriinsight: {
     tag: 'Data & ML Platform',
@@ -74,7 +77,7 @@ const CASE_STUDIES = {
     tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI', 'GitHub Pages'],
     links: [
       { label: 'Live Demo', href: 'https://rajvardhan0105.github.io/EchoMusic/', primary: true },
-      { label: 'GitHub', href: 'https://github.com/rajvardhan0105', primary: false },
+      { label: 'GitHub', href: 'https://github.com/rajvardhan0105/EchoMusic', primary: false },
     ],
   },
   veloxai: {
