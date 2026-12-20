@@ -71,6 +71,46 @@ DATA = {
 
     "projects": [
         {
+            "name": "VisionAI",
+            "subtitle": "Assistive Computer Vision & OCR System",
+            "tech": "Python · Gradio · Florence-2 · RapidOCR · OpenCV · Pytest",
+            "description": (
+                "Assistive computer vision and OCR studio built during NIELIT Ropar summer training, "
+                "combining Florence-2 scene captioning, RapidOCR PP-OCRv4, OpenCV enhancement, "
+                "spatial HUD corridors, and dual-mode voice narration.\n\n"
+                "• OpenCV blur/brightness assessment & adaptive gamma correction\n"
+                "• Edge-TTS + offline Windows SAPI5 voice synthesis\n"
+                "• Verified with automated pytest unit & integration tests"
+            ),
+            "url": "https://github.com/rajvardhan0105/VisionAI",
+        },
+        {
+            "name": "AgriInsight Analytics",
+            "subtitle": "10-Page Agriculture & Mandi Intelligence Platform",
+            "tech": "Python · Streamlit · SQLite/MySQL · Plotly · Scikit-learn · Docker",
+            "description": (
+                "Auto-seeding SQLite/MySQL agricultural analytics platform unifying crop production, "
+                "rainfall anomalies, soil NPK adequacy, mandi seasonal indices, and chronological ML forecasts.\n\n"
+                "• Punjab vs Rest-of-India yield benchmark & monsoon deficit/excess classifier\n"
+                "• Argon2 RBAC, ReportLab PDF & OpenPyXL Excel report exports\n"
+                "• Verified with 21 automated pytest checks & Dockerfile"
+            ),
+            "url": "https://github.com/rajvardhan0105/AgriInsight-Analytics",
+        },
+        {
+            "name": "CityCare",
+            "subtitle": "Smart City Issue Reporting & Management System",
+            "tech": "React 18 · TypeScript · Tailwind · Leaflet · Recharts · Firebase",
+            "description": (
+                "Full-stack civic issue reporting platform with Public Live Map (/explore), "
+                "Public Tracker (/track), Citizen Portal, and Municipal Admin Console.\n\n"
+                "• Interactive Leaflet geo-tagging with ward presets & evidence gallery\n"
+                "• SLA Overdue triage, Recharts analytics & TanStack Table CSV exports\n"
+                "• Live Instant Demo deployed on GitHub Pages + Vitest suite"
+            ),
+            "url": "https://rajvardhan0105.github.io/CityCare/",
+        },
+        {
             "name": "EchoMusic",
             "subtitle": "Spotify-Inspired Music Streaming Interface",
             "tech": "HTML · CSS · JavaScript",
@@ -82,7 +122,7 @@ DATA = {
                 "• Interactive music player with custom controls\n"
                 "• Dynamic frontend built using HTML, CSS and JavaScript"
             ),
-            "url": "https://github.com/rajvardhan0105",
+            "url": "https://rajvardhan0105.github.io/EchoMusic/",
         },
         {
             "name": "VeloxAI",

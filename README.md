@@ -19,8 +19,8 @@ I.K. Gujral Punjab Technical University (IKGPTU, 2024–2028) · Former AI &amp;
 | Project / Role | Category | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **VisionAI** *(NIELIT Ropar, June 2026)* | AI &amp; Computer Vision | Assistive vision system combining Florence-2, RapidOCR (PP-OCRv4 ONNX), OpenCV enhancement, Edge-TTS/SAPI5, HUD corridors &amp; pytest | [GitHub](https://github.com/rajvardhan0105/VisionAI) |
-| **AgriInsight Analytics** *(Nov 2026)* | Data &amp; ML Platform | 10-page Streamlit platform with normalized MySQL/SQLite schema, explicit NULL preservation, Argon2 RBAC, forecasting &amp; ReportLab/OpenPyXL exports | [GitHub](https://github.com/rajvardhan0105) |
-| **CityCare** | Full Stack Civic App | React 18, TypeScript, Vite, Tailwind &amp; Firebase civic issue portal with Leaflet geo-tagging, SLA tracking, Zod validation &amp; Vitest | [GitHub](https://github.com/rajvardhan0105) |
+| **AgriInsight Analytics** *(Dec 2026)* | Data &amp; ML Platform | 10-page auto-seeding Streamlit + SQLite/MySQL platform with Punjab benchmark, weather anomalies, NPK adequacy, seasonal indices, forecasting (±1 RMSE), PDF/Excel exports, Docker &amp; 21 pytest checks | [GitHub](https://github.com/rajvardhan0105/AgriInsight-Analytics) |
+| **CityCare** *(Dec 2026)* | Full Stack Civic App | React 18, TypeScript, Vite, Tailwind &amp; Firebase civic portal with public live map/tracker, Leaflet geo-tagging, SLA overdue triage, Recharts analytics &amp; Vitest | [Live Demo](https://rajvardhan0105.github.io/CityCare/) · [GitHub](https://github.com/rajvardhan0105/CityCare) |
 | **EchoMusic** | Frontend UI | Responsive Spotify-inspired music streaming UI with custom playback controls | [Live Demo](https://rajvardhan0105.github.io/EchoMusic/) |
 
 ---
@@ -31,7 +31,7 @@ I.K. Gujral Punjab Technical University (IKGPTU, 2024–2028) · Former AI &amp;
 - **Web &amp; UI:** React, Flask, Streamlit, Gradio, Tailwind CSS, Leaflet, Recharts
 - **Data &amp; AI/ML:** NumPy, Pandas, Scikit-learn, OpenAI / Gemini API, OpenCV, Florence-2, RapidOCR
 - **Databases &amp; Cloud:** MySQL, SQLite, Firebase (Auth, Firestore, Storage, Cloud Functions), REST APIs
-- **Testing &amp; Deployment:** Pytest, Vitest, Git, GitHub, Render, Vercel
+- **Testing &amp; Deployment:** Pytest, Vitest, Docker, Git, GitHub, GitHub Pages, Render, Vercel
 
 ---
 
