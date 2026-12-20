@@ -37,7 +37,10 @@ const CASE_STUDIES = {
       'Argon2 RBAC (Admin, Analyst, Viewer), downloadable ReportLab PDF & OpenPyXL Excel reports, Dockerfile, and 21 automated pytest checks.',
     ],
     tech: ['Python', 'Streamlit', 'SQLite / MySQL', 'Pandas', 'Scikit-learn', 'Plotly', 'Argon2', 'Docker', 'Pytest'],
-    links: [{ label: 'View Repository', href: 'https://github.com/rajvardhan0105/AgriInsight-Analytics', primary: true }],
+    links: [
+      { label: 'Live Demo', href: 'https://rajvardhan0105.github.io/AgriInsight-Analytics/', primary: true },
+      { label: 'View Repository', href: 'https://github.com/rajvardhan0105/AgriInsight-Analytics', primary: false },
+    ],
   },
   citycare: {
     tag: 'Full Stack Civic App · Live',

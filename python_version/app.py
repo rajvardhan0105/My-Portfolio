@@ -95,7 +95,7 @@ DATA = {
                 "• Argon2 RBAC, ReportLab PDF & OpenPyXL Excel report exports\n"
                 "• Verified with 21 automated pytest checks & Dockerfile"
             ),
-            "url": "https://github.com/rajvardhan0105/AgriInsight-Analytics",
+            "url": "https://rajvardhan0105.github.io/AgriInsight-Analytics/",
         },
         {
             "name": "CityCare",
